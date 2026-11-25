@@ -1530,6 +1530,10 @@ const conservationTopics = {
         name: "Ray-finned Fish Evolution",
         type: "Evolution Topic"
     }, 
+    arachnidEvolution: {
+        name: "Arachnid Evolution",
+        type: "Evolution Topic"
+    }, 
     insectEvolution: {
         name: "Insect Evolution",
         type: "Evolution Topic"

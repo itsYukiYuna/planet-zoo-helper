@@ -160,12 +160,12 @@ import {
     //         req1: {
     //             requirement: "text", 
     //             value: 0, 
-    //             valueType: "text" 
+    //             valueType: "text"
     //         }, 
     //         req2: {
     //             requirement: "text", 
     //             value: 0, 
-    //             valueType: "text" 
+    //             valueType: "text"
     //         }, 
     //         req3: {
     //             requirement: "Food Grade 2", 
@@ -173,19 +173,19 @@ import {
     //         req4: {
     //             requirement: "text", 
     //             value: 0, 
-    //             valueType: "text" 
+    //             valueType: "text"
     //         }, 
     //         req5: {
     //             requirement: "text", 
     //             value: 0, 
-    //             valueType: "text" 
+    //             valueType: "text"
     //         }
     //     }, 
 
     //     standardCoat: {
     //         standard: {
     //             name: "Standard", 
-    //             description: "text" 
+    //             description: "text"
     //         }
     //     }, 
 
@@ -193,7 +193,7 @@ import {
     //         name: {
     //             name: "name", 
     //             description: "text", 
-    //             icon: "image" 
+    //             icon: "image"
     //         }
     //     }, 
 
@@ -201,10 +201,10 @@ import {
     //     neutralRelationships: [""], 
 
     //     album: {
-    //     name: "/pz2/images/albums/animal/image" 
+    //     name: "/pz2/images/albums/animal/image"
     //     }, 
 
-    //     notes: "" 
+    //     notes: ""
     // }, 
 
 const animals = {
@@ -252,13 +252,13 @@ const animals = {
         rolesRequired: [speciesRoles.mediumPrey], 
         releaseGroups: {
             femaleGroup: {
-                name: "Maternal Family Group",  
+                name: "Maternal Family Group", 
                 females: 1, 
                 longevity: 30, 
                 fertility: 20
             }, 
             solitaryMale: {
-                males: 1,  
+                males: 1, 
                 longevity: 30, 
                 fertility: 20
             }
@@ -414,7 +414,7 @@ const animals = {
             name: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/a76b1ada/Tiger_Sumatran_illustration.jpg"
         }, 
 
-        notes: "The first animal to be revealed in the PZ2 trailer on 2026/05/28 and the poster animal of the game, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "The first animal to be revealed in the PZ2 trailer on 2026/05/28 and the poster animal of the game, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 2 ---
     africanSavannahElephant:{
@@ -457,7 +457,7 @@ const animals = {
         releaseGroups: {
             maleGroup: {
                 name: "Bull Group", 
-                males: 2,  
+                males: 2, 
                 longevity: 30, 
                 fertility: 25, 
                 immunity: 40, 
@@ -472,7 +472,7 @@ const animals = {
             }, 
             solitaryMale: {
                 name: "Solitary Bull", 
-                males: 1,  
+                males: 1, 
                 longevity: 40, 
                 fertility: 25, 
                 immunity: 30
@@ -614,7 +614,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram the same day, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram the same day, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 3 ---
     secretarybird:{
@@ -657,7 +657,7 @@ const animals = {
         releaseGroups: {
             breedingPartners: {
                 males: 1, 
-                females: 1,  
+                females: 1, 
                 fertility: 20, 
                 immunity: 15, 
                 geneticDiversity: 50
@@ -794,7 +794,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news the same day, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news the same day, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 4 ---
     africanPenguin:{
@@ -845,7 +845,7 @@ const animals = {
             breedingPartners: {
                 name: "Bonded Pair", 
                 males: 1, 
-                females: 1,  
+                females: 1, 
                 longevity: 20, 
                 fertility: 15, 
                 geneticDiversity: 50
@@ -992,7 +992,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Revealed via Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 5 ---
     europeanBison:{
@@ -1041,7 +1041,7 @@ const animals = {
             }, 
             maleGroup: {
                 name: "Bull Group", 
-                males: 2,  
+                males: 2, 
                 longevity: 15, 
                 geneticDiversity: 40
             }
@@ -1180,7 +1180,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Revealed via Zoopedia Bundle#1 from 2026/06/23."
     }, 
 
     // --- Zoopedia bundle#2 2026/06/30 ---
@@ -1377,11 +1377,11 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: [""], 
+        neutralRelationships: ["Western Lowland Gorilla"], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day, was part of Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day, was part of Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 7 ---
     saltwaterCrocodile:{
@@ -1570,7 +1570,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 8 ---
     commonHippopotamus:{
@@ -1620,8 +1620,8 @@ const animals = {
                 geneticDiversity: 30
             }, 
             solitaryMale: {
-                males: 1,  
-                longevity: 30,  
+                males: 1, 
+                longevity: 30, 
                 immunity: 20
             }
         }, 
@@ -1759,7 +1759,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Teased during the PZ2 trailer on 2026/05/28 with the pre-order bonus and confirmed in PC Gamer Magazine on 2026/06/18, was part of Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Teased during the PZ2 trailer on 2026/05/28 with the pre-order bonus and confirmed in PC Gamer Magazine on 2026/06/18, was part of Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 9 ---
     goodfellowsTreeKangaroo:{
@@ -1941,7 +1941,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Teased during the PZ2 trailer on 2026/05/28 on a zookeeper's tablet and confirmed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Teased during the PZ2 trailer on 2026/05/28 on a zookeeper's tablet and confirmed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 10 ---
     redPanda:{
@@ -1984,7 +1984,7 @@ const animals = {
         releaseGroups: {
             femaleGroup: {
                 name: "Maternal Family Group", 
-                females: 1,  
+                females: 1, 
                 longevity: 30, 
                 fertility: 20
             }, 
@@ -2137,7 +2137,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Teased on 2026/06/26 with 'Guess the Animal' and confirmed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Teased on 2026/06/26 with 'Guess the Animal' and confirmed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 11 ---
     humpheadWrasse:{
@@ -2190,7 +2190,7 @@ const animals = {
             }, 
             breedingPartners: {
                 males: 1, 
-                females: 1,  
+                females: 1, 
                 fertility: 30, 
                 immunity: 20, 
                 geneticDiversity: 50
@@ -2314,12 +2314,12 @@ const animals = {
 
         colourmorphs: null, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Ocean Sunfish", "Red Lionfish"], 
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 12 ---
     brownTrout:{
@@ -2452,7 +2452,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 13 ---
     europeanPeacock:{
@@ -2554,7 +2554,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
     // --- # 14 ---
     danubeCrestedNewt:{
@@ -2656,7 +2656,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30." 
+        notes: "Revealed via Zoopedia Bundle#2 from 2026/06/30."
     }, 
 
     // --- Zoopedia bundle#3 2026/07/07 ---
@@ -2706,7 +2706,7 @@ const animals = {
                 immunity: 20
             }, 
             solitaryFemale: {
-                females: 1,  
+                females: 1, 
                 fertility: 30, 
                 immunity: 20
             }, 
@@ -2841,12 +2841,12 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "", "Dolphinfish", "", "Humphead Wrasse", "Indo-Pacific Leopard Shark", "", "Ocellated Eagle Ray", "Red Lionfish", "", ""], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day - the poster aquarium species of the game, was part of Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day - the poster aquarium species of the game, was part of Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 16 ---
     plainsZebra:{
@@ -3038,7 +3038,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 17 ---
     blueWildebeest:{
@@ -3240,7 +3240,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 18 ---
     lion:{
@@ -3292,7 +3292,7 @@ const animals = {
             }, 
             maleGroup: {
                 name: "Male Coalition", 
-                males: 2,  
+                males: 2, 
                 longevity: 40, 
                 fertility: 30, 
                 immunity: 25, 
@@ -3456,7 +3456,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Mentioned on the official website news on 2026/05/28, teased on 2026/07/03 with 'Guess the Animal', revealed in the feature focus video and article on 2026/07/07, was part of Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Mentioned on the official website news on 2026/05/28, teased on 2026/07/03 with 'Guess the Animal', revealed in the feature focus video and article on 2026/07/07, was part of Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 19 ---
     redDeer:{
@@ -3646,7 +3646,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news the next day, was part of Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news the next day, was part of Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 20 ---
     eurasianBrownBear:{
@@ -3689,7 +3689,7 @@ const animals = {
         releaseGroups: {
             mixedGroup: {
                 males: 1, 
-                females: 3,  
+                females: 3, 
                 fertility: 20, 
                 immunity: 15, 
                 geneticDiversity: 25
@@ -3842,7 +3842,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 21 ---
     commonBluetongue:{
@@ -3944,7 +3944,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07."
     }, 
     // --- # 22 ---
     goldenPoisonFrog:{
@@ -4047,7 +4047,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07." 
+        notes: "Revealed via Zoopedia Bundle#3 from 2026/07/07."
     }, 
 
     // --- Zoopedia bundle#4 2026/07/14 ---
@@ -4233,11 +4233,11 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Sardine", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Sardine", "Palette Surgeonfish", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/02, was part of Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 24 ---
     masaiGiraffe:{
@@ -4294,7 +4294,7 @@ const animals = {
             }, 
             femaleGroup: {
                 name: "Maternal Family Group", 
-                females: 4,  
+                females: 4, 
                 longevity: 20, 
                 immunity: 15
             }
@@ -4425,7 +4425,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed and confirmed in the gameplay trailer and the official website news on 2026/06/07, was part of Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed and confirmed in the gameplay trailer and the official website news on 2026/06/07, was part of Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 25 ---
     aardvark:{
@@ -4608,7 +4608,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 26 ---
     gemsbok:{
@@ -4658,7 +4658,7 @@ const animals = {
             }, 
             maleGroup: {
                 name: "Male Bachelor Herd", 
-                males: 3,  
+                males: 3, 
                 longevity: 20, 
                 immunity: 15
             }
@@ -4803,7 +4803,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 27 ---
     bluntheadCichlid:{
@@ -4947,11 +4947,11 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["", "Clown Loach", ""], 
+        neutralRelationships: ["Boeseman's Rainbowfish", "Clown Loach", ""], 
 
         album: null, 
 
-        notes: "Teased on 2026/07/10 with 'Guess the Animal' and revealed via Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Teased on 2026/07/10 with 'Guess the Animal' and revealed via Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 28 ---
     giantMalaysianLeafInsect:{
@@ -5054,7 +5054,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 29 ---
     fireSalamander:{
@@ -5162,7 +5162,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14." 
+        notes: "Revealed via Zoopedia Bundle#4 from 2026/07/14."
     }, 
     // --- # 30 ---
     africanLeopard:{
@@ -5348,7 +5348,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the animal spotlight and its own special Zoopedia drop on 2026/07/16 (shortly after Zoopedia Bundle#4)." 
+        notes: "Revealed in the animal spotlight and its own special Zoopedia drop on 2026/07/16 (shortly after Zoopedia Bundle#4)."
     }, 
 
     // --- Zoopedia bundle#5 2026/07/21 --- 
@@ -5538,12 +5538,12 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "", "Pacific Sardine", "", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Red Lionfish"], 
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on Instagram on 2026/06/11, was part of Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on Instagram on 2026/06/11, was part of Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 32 ---
     redLionfish:{
@@ -5719,11 +5719,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Sardine", "", "", "", "Schooling Bannerfish", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "", "", "Schooling Bannerfish", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Teased on 2026/07/16 with 'Guess the Animal' and revealed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Teased on 2026/07/16 with 'Guess the Animal' and revealed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 33 ---
     blacktipReefShark:{
@@ -5917,12 +5917,12 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Blackspotted Puffer", "", "Dolphinfish", "", "Hawksbill Turtle", "Humphead Wrasse", "Indo-Pacific Leopard Shark", "", "Ocellated Eagle Ray", "Red Lionfish", "", ""], 
 
         album: null, 
 
-        notes: "Revealed and confirmed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed and confirmed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 34 ---
     springbok:{
@@ -6120,7 +6120,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 35 ---
     gharial:{
@@ -6299,7 +6299,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 36 ---
     schoolingBannerfish:{
@@ -6417,11 +6417,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 37 ---
     africanTigerfish:{
@@ -6543,7 +6543,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed and confirmed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed and confirmed in the feature focus and via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 38 ---
     gilaMonster:{
@@ -6645,7 +6645,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21."
     }, 
     // --- # 39 ---
     boaConstrictor:{
@@ -6753,7 +6753,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21." 
+        notes: "Revealed via Zoopedia Bundle#5 from 2026/07/21."
     }, 
 
     // --- Zoopedia bundle#6 2026/07/28 --- 
@@ -6946,7 +6946,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 41 ---
     blackspottedPuffer:{
@@ -7137,11 +7137,11 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 42 ---
     pacificSardine:{
@@ -7257,11 +7257,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 43 ---
     goldenTrevally:{
@@ -7377,11 +7377,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07, was part of Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07, was part of Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 44 ---
     clownLoach:{
@@ -7510,11 +7510,11 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blunthead Cichlid", "", ""], 
+        neutralRelationships: ["Blunthead Cichlid", "Boeseman's Rainbowfish", ""], 
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 45 ---
     americanBullfrog:{
@@ -7622,7 +7622,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 46 ---
     diamondbackTerrapin:{
@@ -7724,7 +7724,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28." 
+        notes: "Revealed via Zoopedia Bundle#6 from 2026/07/28."
     }, 
     // --- # 47 ---
     indoPacificLeopardShark:{
@@ -7918,12 +7918,12 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Ocean Sunfish", "Red Lionfish"], 
 
         album: null, 
 
-        notes: "Teased on 2026/07/23 with 'Guess the Animal' and revealed in the animal spotlight and its own special Zoopedia drop on 2026/07/30 (shortly after Zoopedia Bundle#6)." 
+        notes: "Teased on 2026/07/23 with 'Guess the Animal' and revealed in the animal spotlight and its own special Zoopedia drop on 2026/07/30 (shortly after Zoopedia Bundle#6)."
     }, 
 
     // --- Zoopedia bundle#7 2026/08/04 --- 
@@ -8114,7 +8114,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day - the poster bird of the game, was part of Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on the official website news and Instagram the same day - the poster bird of the game, was part of Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 49 ---
     longEaredOwl:{
@@ -8259,12 +8259,12 @@ const animals = {
             req1: {
                 requirement: "Trees", 
                 value: 4, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Climbable", 
                 value: 10, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -8272,19 +8272,19 @@ const animals = {
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Bamboo Feeder", 
                 value: 2, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Tan marbled body, brown patterned wings" 
+                description: "Tan marbled body, brown patterned wings"
             }
         }, 
 
@@ -8292,7 +8292,7 @@ const animals = {
             albino: {
                 name: "Albino", 
                 description: "White feathers, red eyes", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/7b6774dd/Owl_LongEared_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/7b6774dd/Owl_LongEared_headshot_Albino.png"
             }
         }, 
 
@@ -8301,7 +8301,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 50 ---
     greyWolf:{
@@ -8441,12 +8441,12 @@ const animals = {
             req1: {
                 requirement: "Dog Ball", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Small Bubble Machine", 
                 value: 2, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -8454,27 +8454,27 @@ const animals = {
             req4: {
                 requirement: "Leaf Litter", 
                 value: 8, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req5: {
                 requirement: "Water Surface Area", 
                 value: 25, 
-                valueType: "m²" 
+                valueType: "m²"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Cream fur coat with grey/dark/black mottling" 
+                description: "Cream fur coat with grey/dark/black mottling"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Tan-brown fur coat with grey/dark/black mottling" 
+                description: "Tan-brown fur coat with grey/dark/black mottling"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Grey-brown fur coat with grey/dark/black mottling" 
+                description: "Grey-brown fur coat with grey/dark/black mottling"
             }
         }, 
 
@@ -8482,17 +8482,17 @@ const animals = {
             whiteMorph: {
                 name: "White Morph", 
                 description: "White fur coat with black mottling", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Albino.png"
             }, 
             melanistic: {
                 name: "Melanistic", 
                 description: "Melanistic: Black fur coat", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Erythristic.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Erythristic.png"
             }, 
             darkerVariation: {
                 name: "Darker Variation", 
                 description: "Red-brown fur coat with black mottling", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Leucistic.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8bb3d123/Wolf_Grey_headshot_Leucistic.png"
             }
         }, 
 
@@ -8501,7 +8501,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed on 2026/06/06 during Wholesome Direct, was part of Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed on 2026/06/06 during Wholesome Direct, was part of Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 51 ---
     meerkat:{
@@ -8639,12 +8639,12 @@ const animals = {
             req1: {
                 requirement: "Shrub", 
                 value: 6, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Tunnel", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -8652,27 +8652,27 @@ const animals = {
             req4: {
                 requirement: "Small Rocky Cover", 
                 value: 12, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req5: {
                 requirement: "Animal Burrow - Small", 
                 value: 4, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Beige fur with dark banding on back" 
+                description: "Beige fur with dark banding on back"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Pale brown fur with dark banding on back" 
+                description: "Pale brown fur with dark banding on back"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Red brown fur with dark banding on back" 
+                description: "Red brown fur with dark banding on back"
             }
         }, 
 
@@ -8680,12 +8680,12 @@ const animals = {
             leucistic: {
                 name: "Leucistic", 
                 description: "Leucistic: White fur with dark banding on back", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/e01b43c9/Meerkat_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/e01b43c9/Meerkat_headshot_Albino.png"
             }, 
             albino: {
                 name: "Albino", 
                 description: "Albino: White fur and pink skin", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/e01b43c9/Meerkat_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/e01b43c9/Meerkat_headshot_Albino.png"
             }
         }, 
 
@@ -8694,7 +8694,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Teased on 2026/07/30 with 'Guess the Animal' and revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Teased on 2026/07/30 with 'Guess the Animal' and revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 52 ---
     capeBuffalo:{
@@ -8831,12 +8831,12 @@ const animals = {
             req1: {
                 requirement: "Trees", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Sand", 
                 value: 40, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -8844,27 +8844,27 @@ const animals = {
             req4: {
                 requirement: "Waterlogged", 
                 value: 25, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req5: {
                 requirement: "African Savannah Social Group", 
                 value: 1, 
-                valueType: "Species" 
+                valueType: "Species"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Brown-black coat" 
+                description: "Brown-black coat"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Grey-black coat" 
+                description: "Grey-black coat"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Black coat" 
+                description: "Black coat"
             }
         }, 
 
@@ -8872,7 +8872,7 @@ const animals = {
             albino: {
                 name: "Albino", 
                 description: "Albino: White mottled coat", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/c82b795f/Buffalo_Cape_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/c82b795f/Buffalo_Cape_headshot_Albino.png"
             }
         }, 
 
@@ -8881,7 +8881,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 53 ---
     thomsonsGazelle:{
@@ -8929,7 +8929,7 @@ const animals = {
             }, 
             maleGroup: {
                 name: "Male Bachelor Herd", 
-                males: 3 
+                males: 3
             }
         }, 
 
@@ -9017,12 +9017,12 @@ const animals = {
             req1: {
                 requirement: "Water Surface Area", 
                 value: 25, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req2: {
                 requirement: "Shrub", 
                 value: 8, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -9030,27 +9030,27 @@ const animals = {
             req4: {
                 requirement: "Grass", 
                 value: 10, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req5: {
                 requirement: "African Savannah Social Group", 
                 value: 1, 
-                valueType: "Species" 
+                valueType: "Species"
             }
         }, 
 
         standardCoat: {
             standardLight: {
                 name: "Standard", 
-                description: "Tan coat with dark stripe and white belly" 
+                description: "Tan coat with dark stripe and white belly"
             }, 
             standard: {
                 name: "Standard", 
-                description: "Red-brown coat with dark stripe and white belly" 
+                description: "Red-brown coat with dark stripe and white belly"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Dark brown coat with dark stripe and white belly" 
+                description: "Dark brown coat with dark stripe and white belly"
             }
         }, 
 
@@ -9058,7 +9058,7 @@ const animals = {
             leucistic: {
                 name: "Leucistic", 
                 description: "Leucistic: White coat", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/4f0e28b0/Gazelle_Thomsons_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/4f0e28b0/Gazelle_Thomsons_headshot_Albino.png"
             }
         }, 
 
@@ -9067,7 +9067,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 54 ---
     dolphinfish:{
@@ -9216,12 +9216,12 @@ const animals = {
             req1: {
                 requirement: "Rocks", 
                 value: 10, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Deep Water Surface Area", 
                 value: 300, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -9229,30 +9229,30 @@ const animals = {
             req4: {
                 requirement: "Coarse Sand", 
                 value: 90, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req5: {
                 requirement: "Global Pelagic Shoals Social Group", 
                 value: 1, 
-                valueType: "Species" 
+                valueType: "Species"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Green striped back and yellow belly with blue mottling" 
+                description: "Green striped back and yellow belly with blue mottling"
             }
         }, 
 
         colourmorphs: null, 
 
         thrivingRelationships: [""], 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 55 ---
     indoPacificSergeant:{
@@ -9329,7 +9329,7 @@ const animals = {
         foodGrade1: "Copepods", 
         foodGrade1Cost: 180, 
         foodGrade2: "+ Algae Pellets", 
-        foodGrade2Cost: 247,  
+        foodGrade2Cost: 247, 
 
         salinity: [salinity.saltwater], 
         feeders: [feeders.aquaticFeederFlakes], 
@@ -9363,18 +9363,18 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Yellow-black vertical banding with silver underside" 
+                description: "Yellow-black vertical banding with silver underside"
             }
         }, 
 
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 56 ---
     sriLankanRose:{
@@ -9465,7 +9465,7 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "White wings with black rim and veins, red spots on hindwing, red and black body" 
+                description: "White wings with black rim and veins, red spots on hindwing, red and black body"
             }
         }, 
 
@@ -9476,7 +9476,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
     // --- # 57 ---
     giantSlipperyFrog:{
@@ -9511,7 +9511,7 @@ const animals = {
 
         nativeRange: [nativeRange.africa], 
         biomes: [biomes.lakesRivers], 
-        nativeRangeMap: "Africa",  
+        nativeRangeMap: "Africa", 
 
         dominance: "None", 
         socialGroup: null, 
@@ -9567,7 +9567,7 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Dark olive body" 
+                description: "Dark olive body"
             }
         }, 
 
@@ -9578,7 +9578,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04." 
+        notes: "Revealed via Zoopedia Bundle#7 from 2026/08/04."
     }, 
 
     // --- Zoopedia bundle#8 2026/08/11 --- 
@@ -9716,12 +9716,12 @@ const animals = {
             req1: {
                 requirement: "Climbable", 
                 value: 10, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Water Surface Area", 
                 value: 10, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -9729,19 +9729,19 @@ const animals = {
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Cup Nest - Large", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Brown and white mottled body, dark brown flight feathers, white tail and head" 
+                description: "Brown and white mottled body, dark brown flight feathers, white tail and head"
             }
         }, 
 
@@ -9752,7 +9752,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 59 ---
     greatHornbill:{
@@ -9799,7 +9799,7 @@ const animals = {
                 longevity: 15
             }, 
             solitaryMale: {
-                males: 1,  
+                males: 1, 
                 longevity: 15
             }, 
             breedingPartners: {
@@ -9847,7 +9847,7 @@ const animals = {
         temperatureRange: {min: 18, max: 33}, 
         plantCoverage: {min: 40, max: 100}, 
         grassRange: {min: 0, max: 40}, 
-        sandRange: {min: 0, max: 5},  
+        sandRange: {min: 0, max: 5}, 
         soilRange: {min: 40, max: 100}, 
         rockRange: {min: 0, max: 20}, 
         waterloggedRange: {min: 0, max: 10}, 
@@ -9896,51 +9896,51 @@ const animals = {
             req1: {
                 requirement: "Climbable", 
                 value: 6, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Fruit Bearing Tree", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
-                requirement: "Food Grade 2", 
+                requirement: "Food Grade 2"
             }, 
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Mirror Mobile", 
                 value: 2, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Black and white feathers, yellow markings and beak, red eyes (male) / white eyes (female)" 
+                description: "Black and white feathers, yellow markings and beak, red eyes (male) / white eyes (female)"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Black and white feathers, pale yellow markings and beak, red eyes (male) / white eyes (female)" 
+                description: "Black and white feathers, pale yellow markings and beak, red eyes (male) / white eyes (female)"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Black and white feathers, apricot markings and beak, red eyes (male) / white eyes (female)" 
+                description: "Black and white feathers, apricot markings and beak, red eyes (male) / white eyes (female)"
             }
         }, 
 
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["", "", "", "", "", "", "", ""], 
+        neutralRelationships: ["", "", "", "Malayan Tapir", "", "", "", ""], 
 
         album: null, 
 
-        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed in the gameplay trailer on 2026/06/07 and confirmed on the official website news, was part of Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 60 ---
     spottedHyena:{
@@ -10084,40 +10084,40 @@ const animals = {
             req1: {
                 requirement: "Light Soil", 
                 value: 40, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req2: {
                 requirement: "Piñata Zebra", 
                 value: 3, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req3: {
-                requirement: "Food Grade 2", 
+                requirement: "Food Grade 2"
             }, 
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Water Surface Area", 
                 value: 25, 
-                valueType: "m²" 
+                valueType: "m²"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Golden fur with brown spots" 
+                description: "Golden fur with brown spots"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Sandy fur with brown spots" 
+                description: "Sandy fur with brown spots"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Grey fur with brown spots" 
+                description: "Grey fur with brown spots"
             }
         }, 
 
@@ -10125,7 +10125,7 @@ const animals = {
             leucistic: {
                 name: "Leucistic", 
                 description: "Leucistic: Reddish coat with faint brown spots", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/9ce5814b/Hyena_Spotted_headshot_Leucistic.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/9ce5814b/Hyena_Spotted_headshot_Leucistic.png"
             }
         }, 
 
@@ -10134,7 +10134,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Teased on 2026/08/06 with 'Guess the Animal' and revealed via Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Teased on 2026/08/06 with 'Guess the Animal' and revealed via Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 61 ---
     eurasianLynx:{
@@ -10271,40 +10271,40 @@ const animals = {
             req1: {
                 requirement: "Trees", 
                 value: 4, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Climbing Area", 
                 value: 45, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req3: {
-                requirement: "Food Grade 2", 
+                requirement: "Food Grade 2"
             }, 
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Rotation Line Feeder", 
                 value: 2, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Red golden fur, black markings, tail tip and ear tufts" 
+                description: "Red golden fur, black markings, tail tip and ear tufts"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Pale golden fur, black markings, tail tip and ear tufts" 
+                description: "Pale golden fur, black markings, tail tip and ear tufts"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Dark golden fur, black markings, tail tip and ear tufts" 
+                description: "Dark golden fur, black markings, tail tip and ear tufts"
             }
         }, 
 
@@ -10312,7 +10312,7 @@ const animals = {
             leucistic: {
                 name: "Leucistic", 
                 description: "Leucistic: Pale tan fur with faint markings", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/bd4f6b05/Lynx_Eurasian_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/bd4f6b05/Lynx_Eurasian_headshot_Albino.png"
             }
         }, 
 
@@ -10321,7 +10321,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 62 ---
     yellowTang:{
@@ -10432,18 +10432,18 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Yellow body" 
+                description: "Yellow body"
             }
         }, 
 
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", ""], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", ""], 
 
         album: null, 
 
-        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/11, was part of Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed in the PZ2 trailer on 2026/05/28 and confirmed on Instagram on 2026/06/11, was part of Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 63 ---
     oldWorldSwallowtail:{
@@ -10534,7 +10534,7 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Pale yellow wings with black markings, blue border occelli and red eyespots on hindwings" 
+                description: "Pale yellow wings with black markings, blue border occelli and red eyespots on hindwings"
             }
         }, 
 
@@ -10545,7 +10545,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 64 ---
     westernDiamondbackRattlesnake:{
@@ -10636,7 +10636,7 @@ const animals = {
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Tan scaled body with dark diamond markings" 
+                description: "Tan scaled body with dark diamond markings"
             }
         }, 
 
@@ -10644,7 +10644,7 @@ const animals = {
             albino: {
                 name: "Albino", 
                 description: "White scaled body with yellow diamond markings", 
-                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/db6e1446/Viper_WesternDiamondback_headshot_Albino.png" 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/db6e1446/Viper_WesternDiamondback_headshot_Albino.png"
             }
         }, 
 
@@ -10653,7 +10653,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11." 
+        notes: "Revealed via Zoopedia Bundle#8 from 2026/08/11."
     }, 
     // --- # 65 ---
     shoebill:{
@@ -10799,12 +10799,12 @@ const animals = {
             req1: {
                 requirement: "Reed", 
                 value: 10, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }, 
             req2: {
                 requirement: "Water Surface Area", 
                 value: 50, 
-                valueType: "m²" 
+                valueType: "m²"
             }, 
             req3: {
                 requirement: "Food Grade 2"
@@ -10812,27 +10812,27 @@ const animals = {
             req4: {
                 requirement: "Native Plants", 
                 value: 50, 
-                valueType: "%" 
+                valueType: "%"
             }, 
             req5: {
                 requirement: "Block of Frozen Fish", 
                 value: 2, 
-                valueType: "Objects" 
+                valueType: "Objects"
             }
         }, 
 
         standardCoat: {
             standard: {
                 name: "Standard", 
-                description: "Grey feathers" 
+                description: "Grey feathers"
             }, 
             standardLight: {
                 name: "Standard", 
-                description: "Light grey feathers" 
+                description: "Light grey feathers"
             }, 
             standardDark: {
                 name: "Standard", 
-                description: "Dark grey feathers" 
+                description: "Dark grey feathers"
             }
         }, 
 
@@ -10843,7 +10843,1221 @@ const animals = {
 
         album: null, 
 
-        notes: "Revealed in the animal spotlight and its own special Zoopedia drop on 2026/08/13 (shortly after Zoopedia Bundle#8)." 
+        notes: "Revealed in the animal spotlight and its own special Zoopedia drop on 2026/08/13 (shortly after Zoopedia Bundle#8)."
+    }, 
+
+    // --- Zoopedia bundle#9 2026/08/18 --- 
+
+    // // --- # 66 ---
+    malayanTapir:{
+        name: "Malayan Tapir", 
+        latin: "Tapirus indicus", 
+        image: "/pz2/images/animals/malayanTapir.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMzAzMmQyNmEvVGFwaXJfTWFsYXlhbi5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxOTIwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiJiYzAyODM4ZC04MTgwLTQ4YzMtODMzOC1hMzU3NTY5NGMyZDcifX0=", 
+        headshot: "/pz2/images/animal_headshots/malayanTapir_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/3032d26a/Tapir_Malayan_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/3032d26a/Tapir_Malayan_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/3032d26a/Tapir_Malayan_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/malayan-tapir", 
+        wiki: "https://en.wikipedia.org/wiki/Malayan_tapir", 
+   
+        class: "Mammalia", 
+        order: "Perissodactyla", 
+        family: "Tapiridae", 
+        genus: "Tapirus", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitat, enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.selectSpecies, 
+        conservation: conservation.endangered, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 3, 
+        franchiseAccreditation: 3, 
+
+        nativeRange: [nativeRange.asia], 
+        biomes: [biomes.tropical, biomes.wetlands], 
+        nativeRangeMap: "Asia", 
+        wildlifeReserves: [wildlifeReserves.sumatraReserve], 
+        researchGate: wildlifeReserves.sumatraReserve, 
+        ecosystems: [ecosystems.lowlandRainforest], 
+        speciesRoles: [speciesRoles.grazers, speciesRoles.terrestrialSeedDispersers, speciesRoles.mediumPrey], 
+        rolesRequired: null, 
+        releaseGroups: {
+            femaleGroup: {
+                name: "Maternal Family Group", 
+                females: 1, 
+                longevity: 20, 
+                immunity: 15
+            }, 
+            solitaryMale: {
+                males: 1, 
+                longevity: 20, 
+                fertility: 15
+            }
+        }, 
+
+        temperament: temperament.shy, 
+        dominance: "None", 
+        socialGroup: socialGroup.group, 
+        offspringDispersal: offspringDispersal.none, 
+        matingSystem: matingSystem.monogamous, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 2, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 1, 
+        maxFemalesMixed: 1, 
+        maxFemalesBachelor: 1, 
+
+        offspringPerMating: {min: 1, max: 1}, 
+        preBirthMonths: 13.1, 
+        interbirthMonths: 11, 
+        juvenileYears: 3, 
+        adultYears: 20, 
+        elderlyYears: 13, 
+        maturityAge: 3, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 2, 
+        barrierHeight: 1.25, 
+        landArea: 430, 
+        landPerAddAdult: 56, 
+        shelterArea: 12, 
+        shelterPerAddAdult: 12, 
+        waterArea: 37, 
+        waterPerAddAdult: 19, 
+
+        temperatureRange: {min: 18, max: 33}, 
+        plantCoverage: {min: 15, max: 100}, 
+        grassRange: {min: 20, max: 50}, 
+        sandRange: {min: 0, max: 10}, 
+        soilRange: {min: 30, max: 80}, 
+        rockRange: {min: 0, max: 20}, 
+        waterloggedRange: {min: 0, max: 100}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Hay", 
+        foodGrade1Cost: 323, 
+        foodGrade1CostJuv: 161.5, 
+        foodGrade2: "+ Herbivore Pellets", 
+        foodGrade2Cost: 449, 
+        foodGrade2CostJuv: 224.5, 
+
+        feeders: [feeders.foodTrough, feeders.wallFeeder, feeders.groundWaterFountain, feeders.waterPipe], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.barrelFeederSmall, foodEnrichment.fruitSpikeTree, foodEnrichment.hangingGrazerFeeder, foodEnrichment.melonFeeder], 
+        toyEnrichment: [toyEnrichment.mudBath, toyEnrichment.plantScreen, toyEnrichment.rubberChicken, toyEnrichment.rubbingPillar, toyEnrichment.smallBall, toyEnrichment.smallIceBall, toyEnrichment.sprinkler], 
+        animalTalk: conservationTopics.theAnimalKingdomTalk, 
+        evolutionTopic: conservationTopics.mammalEvolution, 
+        animalTypesTopic: conservationTopics.walkingAnimals, 
+        activityPattern: conservationTopics.nocturnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.populationFragmentation, conservationTopics.habitatLoss, conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+        diseases: [diseases.avianInfluenza, diseases.bordetellosis, diseases.botulismToxicosis, diseases.campylobacteriosis, diseases.cowpoxVirus, diseases.footAndMouthDisease, diseases.listeriosis, diseases.mrsa, diseases.rotavirus, diseases.salmonellosis, diseases.tetanus, diseases.tularemia], 
+
+        cohabitation: true, 
+        releasable: true, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: true, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: true, 
+        canSwim: true, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Hanging Grazer Feeder", 
+                value: 3, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Aquatic", 
+                value: 10, 
+                valueType: "Objects"
+            }, 
+            req3: {
+                requirement: "Food Grade 2"
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Water Surface Area", 
+                value: 100, 
+                valueType: "m²"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Ashy black coat with white blanket"
+            }, 
+            standardLight: {
+                name: "Standard", 
+                description: "Grey coat with white blanket"
+            }, 
+            standardDark: {
+                name: "Standard", 
+                description: "Black coat with white blanket"
+            }
+        }, 
+
+        colourmorphs: {
+            leucistic: {
+                name: "Leucistic", 
+                description: "Leucistic: White coat", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/3032d26a/Tapir_Malayan_headshot_Albino.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["", "Great Hornbill", "", "", "", "", "", ""], 
+
+        album: null, 
+
+        notes: "Revealed and confirmed on 2026/08/06 in the feature focus, was part of Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 67 ---
+    mountainHare:{
+        name: "Mountain Hare", 
+        latin: "Lepus timidus", 
+        image: "/pz2/images/animals/mountainHare.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvYjRiMDdhM2IvSGFyZV9Nb3VudGFpbi5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxOTIwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiJiYzAyODM4ZC04MTgwLTQ4YzMtODMzOC1hMzU3NTY5NGMyZDcifX0=", 
+        headshot: "/pz2/images/animal_headshots/mountainHare_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b4b07a3b/Hare_Mountain_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b4b07a3b/Hare_Mountain_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b4b07a3b/Hare_Mountain_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/mountain-hare", 
+        wiki: "https://en.wikipedia.org/wiki/Mountain_hare", 
+   
+        class: "Mammalia", 
+        order: "Lagomorpha", 
+        family: "Leporidae", 
+        genus: "Lepus", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitat, enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 1000, 
+        careerAccreditation: 2, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.europe, nativeRange.asia], 
+        biomes: [biomes.temperate, biomes.taiga, biomes.tundra], 
+        nativeRangeMap: "Europe, Asia", 
+        wildlifeReserves: [wildlifeReserves.scottishHighlands, wildlifeReserves.swedenReserve], 
+        researchGate: wildlifeReserves.scottishHighlands, 
+        ecosystems: [ecosystems.moorland, ecosystems.moorland], 
+        speciesRoles: [speciesRoles.grazers, speciesRoles.terrestrialSeedDispersers, speciesRoles.smallPrey], 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                males: 2, 
+                females: 2, 
+                fertility: 15, 
+                geneticDiversity: 20
+            }, 
+            femaleGroup: {
+                name: "Maternal Family Group", 
+                females: 1, 
+                longevity: 15
+            }, 
+            solitaryMale: {
+                males: 1, 
+                longevity: 15
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "Females dominant", 
+        socialGroup: socialGroup.group, 
+        offspringDispersal: offspringDispersal.none, 
+        matingSystem: matingSystem.promiscuous, 
+        matingSeason: [matingSeason.spring, matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.veryEasy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 5, 
+        maxMalesMixed: 4, 
+        maxMalesBachelor: 5, 
+        maxFemalesMixed: 4, 
+        maxFemalesBachelor: 5, 
+
+        offspringPerMating: {min: 1, max: 4}, 
+        preBirthMonths: 1.6, 
+        interbirthMonths: 10, 
+        juvenileYears: 1, 
+        adultYears: 3, 
+        elderlyYears: 6, 
+        maturityAge: 1, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 1, 
+        barrierHeight: 1.25, 
+        landArea: 200, 
+        landPerAddAdult: 90, 
+        shelterArea: 5, 
+        shelterPerAddAdult: 5, 
+
+        temperatureRange: {min: -30, max: 25}, 
+        plantCoverage: {min: 15, max: 100}, 
+        grassRange: {min: 30, max: 100}, 
+        grassShort: {min: 25, max: 100}, 
+        sandRange: {min: 10, max: 30}, 
+        soilRange: {min: 0, max: 40}, 
+        rockRange: {min: 0, max: 40}, 
+        waterloggedRange: {min: 0, max: 0}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Hay", 
+        foodGrade1Cost: 116, 
+        foodGrade1CostJuv: 58, 
+        foodGrade2: "+ Herbivore Pellets", 
+        foodGrade2Cost: 158, 
+        foodGrade2CostJuv: 79, 
+
+        feeders: [feeders.arborealFeedingPlatform, feeders.groundWaterFountain], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.fruitSpikeTree, foodEnrichment.melonFeeder, foodEnrichment.suspendedVeggieFeeder], 
+        toyEnrichment: [toyEnrichment.cardboardBox, toyEnrichment.rattle, toyEnrichment.smallBall, toyEnrichment.smallIceBall, toyEnrichment.tunnel], 
+        animalTalk: conservationTopics.theAnimalKingdomTalk, 
+        evolutionTopic: conservationTopics.mammalEvolution, 
+        animalTypesTopic: conservationTopics.jumpingAnimals, 
+        activityPattern: conservationTopics.nocturnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.climateChange, conservationTopics.foodScarcity, conservationTopics.ecologicalRestoration], 
+        ambience: conservationTopics.mountainEcosystemAmbience, 
+        diseases: [diseases.europeanBrownHareSyndromeVirus, diseases.nematodiasis, diseases.rabbitHaemorrhagicDiseaseVirus, diseases.staphylococcusInfection, diseases.toxoplasmosis], 
+
+        cohabitation: true, 
+        releasable: true, 
+        guestsEnter: true, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: true, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Bushes", 
+                value: 3, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Heavy Soil", 
+                value: 30, 
+                valueType: "m²"
+            }, 
+            req3: {
+                requirement: "Food Grade 2"
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Tree Litter", 
+                value: 10, 
+                valueType: "Objects"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Brown-grey fur, pale legs"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Teased on 2026/08/06 at the end of the feature focus and confirmed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 68 ---
+    westernLowlandGorilla:{
+        name: "Western Lowland Gorilla", 
+        latin: "Gorilla gorilla gorilla", 
+        image: "/pz2/images/animals/westernLowlandGorilla.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvNzgwZjVlMzYvR29yaWxsYV9XZXN0ZXJuTG93bGFuZC5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxOTIwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiJiYzAyODM4ZC04MTgwLTQ4YzMtODMzOC1hMzU3NTY5NGMyZDcifX0=", 
+        headshot: "/pz2/images/animal_headshots/westernLowlandGorilla_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/780f5e36/Gorilla_WesternLowland_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/780f5e36/Gorilla_WesternLowland_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/780f5e36/Gorilla_WesternLowland_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/western-lowland-gorilla", 
+        wiki: "https://en.wikipedia.org/wiki/Western_lowland_gorilla", 
+   
+        class: "Mammalia", 
+        order: "Primates", 
+        family: "Hominidae", 
+        genus: "Gorilla", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.criticallyEndangered, 
+  
+        maxAnimalAppeal: 9000, 
+        careerAccreditation: 4, 
+        franchiseAccreditation: 5, 
+
+        nativeRange: [nativeRange.africa], 
+        biomes: [biomes.tropical, biomes.wetlands], 
+        nativeRangeMap: "Africa", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Family Group", 
+                males: 1, 
+                females: 3, 
+                longevity: 30, 
+                fertility: 40, 
+                immunity: 25, 
+                geneticDiversity: 35
+            }, 
+            solitaryMale: {
+                males: 1, 
+                longevity: 30, 
+                fertility: 25, 
+                immunity: 40
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "1 alpha male per group", 
+        socialGroup: socialGroup.troop, 
+        offspringDispersal: offspringDispersal.allOffspring, 
+        matingSystem: matingSystem.polygynous, 
+        matingSeason: [matingSeason.aseasonal], 
+        reproductionDifficulty: reproductionDifficulty.average, 
+
+        groupSizeMin: 3, 
+        groupMixedMax: 6, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 6, 
+        maxFemalesMixed: 5, 
+        maxFemalesBachelor: 6, 
+
+        offspringPerMating: {min: 1, max: 1}, 
+        preBirthMonths: 9, 
+        interbirthMonths: 60, 
+        juvenileYears: 10, 
+        adultYears: 34, 
+        elderlyYears: 16, 
+        maturityAge: 10, 
+        sterilityAge: 44, 
+
+        barrierStrength: 3, 
+        barrierHeight: 3, 
+        landArea: 1160, 
+        landPerAddAdult: 80, 
+        shelterArea: 15, 
+        shelterPerAddAdult: 15, 
+        climbableArea: 40, 
+        climbablePerAddAdult: 20, 
+
+        temperatureRange: {min: 18, max: 33}, 
+        plantCoverage: {min: 15, max: 100}, 
+        grassRange: null, 
+        grassShort: {min: 20, max: 100}, 
+        sandRange: {min: 0, max: 20}, 
+        soilRange: {min: 10, max: 80}, 
+        rockRange: {min: 0, max: 40}, 
+        waterloggedRange: {min: 0, max: 0}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Leafy Greens and Vegetables", 
+        foodGrade1Cost: 1328, 
+        foodGrade1CostJuv: 664, 
+        foodGrade2: "+ Nutritionally Complete Biscuits", 
+        foodGrade2Cost: 1894, 
+        foodGrade2CostJuv: 947, 
+
+        feeders: [feeders.arborealFeedingPlatform, feeders.groundWaterFountain], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.blockofFrozenFruit, foodEnrichment.fixedRollerFeederLarge, foodEnrichment.forageBox, foodEnrichment.fruitSpikeTree, foodEnrichment.melonFeeder, foodEnrichment.toolPuzzleFeeder], 
+        toyEnrichment: [toyEnrichment.bobbin, toyEnrichment.bobbinDrum, toyEnrichment.curioBall, toyEnrichment.mirrorMobile, toyEnrichment.musicalKeyboard, toyEnrichment.rubberDuck, toyEnrichment.smallBall, toyEnrichment.smallIceBall, toyEnrichment.tyre], 
+        animalTalk: conservationTopics.theAnimalKingdomTalk, 
+        evolutionTopic: conservationTopics.mammalEvolution, 
+        animalTypesTopic: conservationTopics.strongAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.populationFragmentation, conservationTopics.habitatLoss, conservationTopics.infectiousDisease, diseases.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+        diseases: [diseases.avianInfluenza, diseases.bordetellosis, diseases.botulismToxicosis, diseases.campylobacteriosis, diseases.cowpoxVirus, diseases.glanders, diseases.hepatitisA, diseases.listeriosis, diseases.mpox, diseases.mrsa, diseases.qFever, diseases.rotavirus, diseases.salmonellosis, diseases.simianHaemorrhagicFever, diseases.tetanus, diseases.tularemia], 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: true, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: true, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Climbable", 
+                value: 4, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Rocks", 
+                value: 6, 
+                valueType: "Objects"
+            }, 
+            req3: {
+                requirement: "Food Grade 2"
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Water Surface Area", 
+                value: 5, 
+                valueType: "m²"
+            }
+        }, 
+
+        standardCoat: {
+            standardMale: {
+                name: "Standard", 
+                description: "Male: Black body with silver back, dark brown head"
+            }, 
+            standardMaleLight: {
+                name: "Standard", 
+                description: "Male: Black body with silver back, brown head"
+            }, 
+            standardMaleDark: {
+                name: "Standard", 
+                description: "Male: Black body with silver back"
+            }, 
+            standardFemale: {
+                name: "Standard", 
+                description: "Female: Black body and dark brown head"
+            }, 
+            standardFemaleLight: {
+                name: "Standard", 
+                description: "Female: Grey-black body"
+            }, 
+            standardFemaleDark: {
+                name: "Standard", 
+                description: "Female: Black body"
+            }
+        }, 
+
+        colourmorphs: {
+            albino: {
+                name: "Albino", 
+                description: "Albino: White hairs and pink skin", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/780f5e36/Gorilla_WesternLowland_headshot_Albino.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Western Chimpanzee"], 
+
+        album: null, 
+
+        notes: "Teased with an animal sign in the Zoo Tour Gameplay on 2026/06/24 and confirmed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 69 ---
+    galapagosGiantTortoise:{
+        name: "Galapagos Giant Tortoise", 
+        latin: "Chelonoidis nigra", 
+        image: "/pz2/images/animals/galapagosGiantTortoise.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvZDk5MzY0MmEvVG9ydG9pc2VfR2FsYXBhZ29zR2lhbnQuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo4NX0sInRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6MTkyMCwiZml0IjoiY29udGFpbiJ9LCJ2ZXJzaW9uIjoiYmMwMjgzOGQtODE4MC00OGMzLTgzMzgtYTM1NzU2OTRjMmQ3In19", 
+        headshot: "/pz2/images/animal_headshots/galapagosGiantTortoise_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d993642a/Tortoise_GalapagosGiant_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d993642a/Tortoise_GalapagosGiant_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d993642a/Tortoise_GalapagosGiant_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/gal%C3%A1pagos-giant-tortoise", 
+        wiki: "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_tortoise", 
+   
+        class: "Reptilia", 
+        order: "Testudines", 
+        family: "Testudinidae", 
+        genus: "Chelonoidis", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitat, enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.vulnerable, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 1, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.southAmerica], 
+        biomes: [biomes.tropical], 
+        nativeRangeMap: "South America", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                males: 1, 
+                females: 4
+            }, 
+            solitaryMale: {
+                males: 1
+            }, 
+            solitaryFemale: {
+                females: 1
+            }
+        }, 
+
+        temperament: temperament.confident, 
+        dominance: "Largest males", 
+        socialGroup: socialGroup.group, 
+        offspringDispersal: offspringDispersal.maleOffspring, 
+        matingSystem: matingSystem.polygynous, 
+        matingSeason: [matingSeason.spring], 
+        reproductionDifficulty: reproductionDifficulty.veryEasy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 4, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 2, 
+        maxFemalesMixed: 3, 
+        maxFemalesBachelor: 4, 
+
+        offspringPerMating: {min: 2, max: 6}, 
+        preBirthMonths: 8, 
+        interbirthMonths: 22, 
+        juvenileYears: 25, 
+        adultYears: 67, 
+        elderlyYears: 78, 
+        maturityAge: 25, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 1, 
+        barrierHeight: 1, 
+        landArea: 230, 
+        landPerAddAdult: 5, 
+        shelterArea: 10, 
+        shelterPerAddAdult: 10, 
+
+        temperatureRange: {min: 18, max: 33}, 
+        plantCoverage: {min: 0, max: 50}, 
+        grassRange: null, 
+        grassShort: {min: 20, max: 80}, 
+        sandRange: {min: 20, max: 80}, 
+        soilRange: {min: 0, max: 30}, 
+        rockRange: {min: 0, max: 40}, 
+        waterloggedRange: {min: 0, max: 30}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Leafy Greens and Vegetables", 
+        foodGrade1Cost: 296, 
+        foodGrade1CostJuv: 148, 
+        foodGrade2: "+ Herbivore Pellets", 
+        foodGrade2Cost: 404, 
+        foodGrade2CostJuv: 202, 
+
+        feeders: [feeders.foodTrough, feeders.groundWaterFountain], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.blockofFrozenFruit, foodEnrichment.dogBall, foodEnrichment.fruitSpikeTree, foodEnrichment.melonFeeder, foodEnrichment.suspendedVeggieFeeder], 
+        toyEnrichment: [toyEnrichment.herbScentMarker, toyEnrichment.smallBall, toyEnrichment.smallBubbleMachine, toyEnrichment.smallIceBall], 
+        animalTalk: conservationTopics.herpetologyTalk, 
+        evolutionTopic: conservationTopics.reptileEvolution, 
+        animalTypesTopic: conservationTopics.walkingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.overexploitation, conservationTopics.invasiveSpecies], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+        diseases: [diseases.amoebiasis, diseases.avianTuberculosis, diseases.campylobacteriosis, diseases.mycoplasmosis, diseases.nematodiasis, diseases.salmonellosis, diseases.testudinidHerpesvirus, diseases.ulcerativeDermatitis, diseases.ulcerativeStomatitis], 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: true, 
+        burrower: false, 
+        nestingSites: true, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: true, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Shrub", 
+                value: 4, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Waterlogged", 
+                value: 10, 
+                valueType: "m²"
+            }, 
+            req3: {
+                requirement: "Food Grade 2", 
+            }, 
+            req4: {
+                requirement: "Grass", 
+                value: 10, 
+                valueType: "Objects"
+            }, 
+            req5: {
+                requirement: "Water Surface Area", 
+                value: 5, 
+                valueType: "m²"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Grey-brown domed shell"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Teased on 2026/08/13 with 'Guess the Animal' and revealed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 70 ---
+    paletteSurgeonfish:{
+        name: "Palette Surgeonfish", 
+        latin: "Paracanthurus hepatus", 
+        image: "/pz2/images/animals/paletteSurgeonfish.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvZWI1ZmMzY2MvU3VyZ2VvbmZpc2hfUGFsZXR0ZS5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxOTIwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiJiYzAyODM4ZC04MTgwLTQ4YzMtODMzOC1hMzU3NTY5NGMyZDcifX0=", 
+        headshot: "/pz2/images/animal_headshots/paletteSurgeonfish_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/eb5fc3cc/Surgeonfish_Palette_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/eb5fc3cc/Surgeonfish_Palette_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/eb5fc3cc/Surgeonfish_Palette_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/palette-surgeonfish", 
+        wiki: "https://en.wikipedia.org/wiki/Paracanthurus", 
+   
+        class: "Actinopterygii", 
+        order: "Acanthuriformes", 
+        family: "Acanthuridae", 
+        genus: "Paracanthurus", 
+
+        DLC: DLC.basegame, 
+        form: form.collective, 
+        type: types.aquatic, 
+        enclosure: [enclosures.habitat, enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.aquarium, enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.aquaticFull, exhibitTerrain.aquaticHalf, exhibitTerrain.aquaticQuarter], 
+        cohabitationOptions: cohabitationOptions.selectSpecies, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 1000, 
+        careerAccreditation: 3, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.indianOcean, nativeRange.pacificOcean], 
+        biomes: [biomes.reef], 
+        nativeRangeMap: "Indo-Pacific reefs and coasts", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Mixed Shoal", 
+                animals: 1, 
+                shoalHealth: 35
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "None", 
+        socialGroup: socialGroup.shoal, 
+        collectiveExhibit: {min: 1, max: 8}, 
+        collectiveAquarium: {min: 16, max: 30}, 
+        matingSeason: [matingSeason.spring, matingSeason.summer, matingSeason.autumn], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 5, 
+
+        preBirthMonths: 0.1, 
+        interbirthMonths: 3, 
+        juvenileYears: 1, 
+        adultYears: 29, 
+        elderlyYears: 20, 
+        maturityAge: 1, 
+        sterilityAge: "Death", 
+
+        deepWaterArea: 50, 
+        deepWaterPerAddAdult: 15, 
+
+        temperatureRange: {min: 23, max: 28}, 
+        plantCoverage: {min: 20, max: 60}, 
+
+        foodGrade1: "Copepods", 
+        foodGrade1Cost: 120, 
+        foodGrade2: "+ Algae Pellets", 
+        foodGrade2Cost: 164, 
+
+        salinity: [salinity.saltwater], 
+        feeders: [feeders.aquaticFeederFlakes], 
+        animalTalk: conservationTopics.underwaterLifeTalk, 
+        evolutionTopic: conservationTopics.rayfinnedFishEvolution, 
+        animalTypesTopic: conservationTopics.swimmingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.omnivoreDiet, 
+        conservationThreats: [conservationTopics.climateChange, conservationTopics.habitatLoss, conservationTopics.poachingAndTheExoticPetTrade, conservationTopics.ecologicalRestoration], 
+        ambience: conservationTopics.reefEcosystemAmbience, 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: true, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: false, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: true, 
+        canDive: true, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Pacific Ocean morph: Royal blue body with black back and yellow tail fin"
+            }
+        }, 
+
+        colourmorphs: {
+            indianOceanMorph: {
+                name: "Indian Ocean Morph", 
+                description: "Indian Ocean morph: Royal blue body with black back, yellow belly and yellow tail fin", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/eb5fc3cc/Surgeonfish_Palette_headshot_Albino.png"
+            }, 
+            indianOceanMorph: {
+                name: "Indian Ocean Morph", 
+                description: "Indian Ocean morph: Royal blue body with black back, yellow belly and yellow tail fin", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/eb5fc3cc/Surgeonfish_Palette_headshot_Erythristic.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+
+        album: null, 
+
+        notes: "Revealed on 2026/06/06 during Wholesome Direct (Grey Wolf trailer) and confirmed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 71 ---
+    boesemansRainbowfish:{
+        name: "Boeseman's Rainbowfish", 
+        latin: "Melanotaenia boesemani", 
+        image: "/pz2/images/animals/boesemansRainbowfish.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMzg2YzczNDQvUmFpbmJvd2Zpc2hfQm9lc2VtYW5zLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImZpdCI6ImNvbnRhaW4ifSwidmVyc2lvbiI6ImJjMDI4MzhkLTgxODAtNDhjMy04MzM4LWEzNTc1Njk0YzJkNyJ9fQ==", 
+        headshot: "/pz2/images/animal_headshots/boesemansRainbowfish_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/386c7344/Rainbowfish_Boesemans_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/386c7344/Rainbowfish_Boesemans_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/386c7344/Rainbowfish_Boesemans_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/boeseman-s-rainbowfish", 
+        wiki: "https://en.wikipedia.org/wiki/Boeseman%27s_rainbowfish", 
+   
+        class: "Actinopterygii", 
+        order: "Atheriniformes", 
+        family: "Melanotaeniidae", 
+        genus: "Melanotaenia", 
+
+        DLC: DLC.basegame, 
+        form: form.collective, 
+        type: types.aquatic, 
+        enclosure: [enclosures.habitat, enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.aquarium, enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.aquaticFull, exhibitTerrain.aquaticHalf, exhibitTerrain.aquaticQuarter], 
+        cohabitationOptions: cohabitationOptions.selectSpecies, 
+        conservation: conservation.endangered, 
+  
+        maxAnimalAppeal: 1000, 
+        careerAccreditation: 3, 
+        franchiseAccreditation: 3, 
+
+        nativeRange: [nativeRange.asia], 
+        biomes: [biomes.lakesRivers], 
+        nativeRangeMap: "Oceania", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Mixed Shoal", 
+                animals: 1, 
+                shoalHealth: 40
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "Colourful dominance displays", 
+        socialGroup: socialGroup.shoal, 
+        collectiveExhibit: {min: 1, max: 20}, 
+        collectiveAquarium: {min: 30, max: 60}, 
+        matingSeason: [matingSeason.aseasonal], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 4, 
+
+        preBirthMonths: 0.5, 
+        interbirthMonths: 3, 
+        juvenileYears: 0, 
+        adultYears: 6, 
+        elderlyYears: 8, 
+        maturityAge: 0.5, 
+        sterilityAge: "Death", 
+
+        deepWaterArea: 50, 
+        deepWaterPerAddAdult: 15, 
+
+        temperatureRange: {min: 25, max: 28}, 
+        plantCoverage: {min: 20, max: 80}, 
+
+        foodGrade1: "Copepods", 
+        foodGrade1Cost: 130, 
+        foodGrade2: "+ Algae Pellets", 
+        foodGrade2Cost: 181, 
+
+        salinity: [salinity.freshwater], 
+        feeders: [feeders.aquaticFeederFlakes], 
+        animalTalk: conservationTopics.underwaterLifeTalk, 
+        evolutionTopic: conservationTopics.rayfinnedFishEvolution, 
+        animalTypesTopic: conservationTopics.swimmingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.omnivoreDiet, 
+        conservationThreats: [conservationTopics.invasiveSpecies, conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.freshwaterEcosystemAmbience, 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: true, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: false, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: true, 
+        canDive: true, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Shiny blue-orange gradient"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Blunthead Cichlid", "Clown Loach", ""], 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 72 ---
+    easternBrownSnake:{
+        name: "Eastern Brown Snake", 
+        latin: "Pseudonaja textilis", 
+        image: "/pz2/images/animals/easternBrownSnake.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvZDcxYjViN2YvVmlwZXJfRWFzdGVybkJyb3duLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImZpdCI6ImNvbnRhaW4ifSwidmVyc2lvbiI6ImJjMDI4MzhkLTgxODAtNDhjMy04MzM4LWEzNTc1Njk0YzJkNyJ9fQ==", 
+        headshot: "/pz2/images/animal_headshots/easternBrownSnake_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d71b5b7f/Viper_EasternBrown_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d71b5b7f/Viper_EasternBrown_map.png", 
+        illustration: null, 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/eastern-brown-snake", 
+        wiki: "https://en.wikipedia.org/wiki/Eastern_brown_snake", 
+   
+        class: "Reptilia", 
+        order: "Squamata", 
+        family: "Elapidae", 
+        genus: "Pseudonaja", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.xericShallow, exhibitTerrain.xericDeep], 
+        cohabitationOptions: cohabitationOptions.none, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 2000, 
+        careerAccreditation: 3, 
+        franchiseAccreditation: 3, 
+
+        nativeRange: [nativeRange.oceania], 
+        biomes: [biomes.desert, biomes.grassland, biomes.temperate], 
+        nativeRangeMap: "Oceania", 
+
+        dominance: "None", 
+        socialGroup: null, 
+        matingSeason: [matingSeason.autumn], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 5, 
+
+        offspringPerMating: {min: 2, max: 3}, 
+        preBirthMonths: 2.5, 
+        interbirthMonths: 9, 
+        juvenileYears: 2, 
+        adultYears: 7, 
+        elderlyYears: 15, 
+        maturityAge: 2.5, 
+        sterilityAge: "Death", 
+
+        temperatureRange: {min: 23, max: 29}, 
+        humidityRange: {min: 60, max: 85}, 
+
+        foodGrade1: null, 
+        foodGrade1Cost: 225, 
+        foodGrade1CostJuv: null, 
+
+        animalTalk: conservationTopics.herpetologyTalk, 
+        evolutionTopic: conservationTopics.reptileEvolution, 
+        animalTypesTopic: null, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: null, 
+        ambience: conservationTopics.savannahEcosystemAmbience, 
+
+        cohabitation: false, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: true, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Brown scaled skin with pale underside"
+            }
+        }, 
+
+        colourmorphs: {
+            albino: {
+                name: "Albino", 
+                description: "White scaled skin", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/d71b5b7f/Viper_EasternBrown_headshot_Albino.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#9 from 2026/08/18."
+    }, 
+    // --- # 73 ---
+    mexicanRedknee:{
+        name: "Mexican Redknee", 
+        latin: "Brachypelma hamorii", 
+        image: "/pz2/images/animals/mexicanRedknee.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMTMyNWU0MTkvVGFyYW50dWxhX01leGljYW5SZWRrbmVlLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjE5MjAsImZpdCI6ImNvbnRhaW4ifSwidmVyc2lvbiI6ImJjMDI4MzhkLTgxODAtNDhjMy04MzM4LWEzNTc1Njk0YzJkNyJ9fQ==", 
+        headshot: "/pz2/images/animal_headshots/mexicanRedknee_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/1325e419/Tarantula_MexicanRedknee_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/1325e419/Tarantula_MexicanRedknee_map.png", 
+        illustration: null, 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/mexican-redknee", 
+        wiki: "https://en.wikipedia.org/wiki/Brachypelma_hamorii", 
+   
+        class: "Arachnida", 
+        order: "Araneae", 
+        family: "Theraphosidae", 
+        genus: "Brachypelma", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.rainforestDry, exhibitTerrain.rainforestWet], 
+        cohabitationOptions: cohabitationOptions.none, 
+        conservation: conservation.vulnerable, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 3, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.northAmerica], 
+        biomes: [biomes.desert, biomes.tropical, biomes.temperate], 
+        nativeRangeMap: "North America", 
+
+        dominance: "None", 
+        socialGroup: null, 
+        matingSeason: [matingSeason.summer, matingSeason.autumn], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 2, 
+
+        offspringPerMating: {min: 1, max: 3}, 
+        preBirthMonths: 2, 
+        interbirthMonths: 10, 
+        juvenileYears: 5, 
+        adultYears: 20, 
+        elderlyYears: 30, 
+        maturityAge: 5, 
+        sterilityAge: "Death", 
+
+        temperatureRange: {min: 23, max: 29}, 
+        humidityRange: {min: 40, max: 60}, 
+
+        foodGrade1: null, 
+        foodGrade1Cost: 225, 
+        foodGrade1CostJuv: null, 
+
+        animalTalk: conservationTopics.theArthropodWorldTalk, 
+        evolutionTopic: conservationTopics.arachnidEvolution, 
+        animalTypesTopic: null, 
+        activityPattern: conservationTopics.nocturnalBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: [conservationTopics.populationFragmentation, conservationTopics.habitatLoss, conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.forestEcosystemAmbience, 
+
+        cohabitation: false, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: true, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Black hairy abdomen, orange-black cephalothorax, orange-red leg joints"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#9 from 2026/08/18."
     }, 
 
 // --- DELUXE DLC ANIMALS ---
@@ -11017,7 +12231,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28 - the poster bird of the Deluxe Edition, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28 - the poster bird of the Deluxe Edition, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 132 ---
     goldenLionTamarin:{
@@ -11061,7 +12275,7 @@ const animals = {
             mixedGroup: {
                 name: "Family Group", 
                 males: 3, 
-                females: 3,  
+                females: 3, 
                 longevity: 20, 
                 immunity: 15
             }, 
@@ -11197,7 +12411,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 133 ---
     greatHammerhead:{
@@ -11239,13 +12453,13 @@ const animals = {
         rolesRequired: null, 
         releaseGroups: {
             solitaryMale: {
-                males: 1,  
+                males: 1, 
                 longevity: 30, 
                 fertility: 25, 
-                immunity: 40 
+                immunity: 40
             }, 
             solitaryFemale: {
-                females: 1,  
+                females: 1, 
                 longevity: 30, 
                 fertility: 40, 
                 immunity: 25
@@ -11384,7 +12598,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28 - the poster aquarium species of the Deluxe Edition, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28 - the poster aquarium species of the Deluxe Edition, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 134 ---
     longfinBatfish:{
@@ -11500,11 +12714,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 135 ---
     blueAndGoldFusilier:{
@@ -11623,11 +12837,11 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "", "", "", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23."
     }, 
     // --- # 136 ---
     axolotl:{
@@ -11753,7 +12967,7 @@ const animals = {
 
         album: null, 
 
-        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23." 
+        notes: "Confirmed in the PZ2 trailer on 2026/05/28, was part of Zoopedia Bundle#1 from 2026/06/23."
     }
 
 // --- PLACEHOLDER DLC ANIMALS -
