@@ -320,7 +320,7 @@ const ecosystems = {
     lowlandMarsh: {
         name: "Lowland Marsh",
         biome: "Temperate",
-        icon: "/pz2/images/icons/icons_ecosystems_"
+        icon: "/pz2/images/icons/icons_ecosystems_lowlandMarsh.png"
     },
     openCanopyForest: {
         name: "Open Canopy Forest",
@@ -774,7 +774,7 @@ const shelters = {
     waterPlatformNestSmall: {
         name: "Water Platform Nest - Small",
         type: "Nest",
-        icon: "/pz2/images/icons/icons_shelters_"
+        icon: "/pz2/images/icons/icons_shelters_waterPlatformNestSmall.png"
     } 
 };
 

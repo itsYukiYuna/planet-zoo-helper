@@ -2314,7 +2314,7 @@ const animals = {
 
         colourmorphs: null, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Ocean Sunfish", "Red Lionfish"], 
 
         album: null, 
@@ -2841,7 +2841,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Clown Triggerfish", "Dolphinfish", "", "Humphead Wrasse", "Indo-Pacific Leopard Shark", "", "Ocellated Eagle Ray", "Red Lionfish", "Sailfin Snapper", ""], 
 
         album: null, 
@@ -3033,7 +3033,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -3235,7 +3235,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -4233,7 +4233,7 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -4420,7 +4420,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: ["African Savannah Elephant", ""], 
 
         album: null, 
@@ -4798,7 +4798,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -5538,7 +5538,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Red Lionfish"], 
 
         album: null, 
@@ -5719,7 +5719,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "Yellow Tang"], 
 
         album: null, 
 
@@ -5917,7 +5917,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blue and Gold Fusilier", "", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Golden Trevally", "", "Indo-Pacific Sergeant", "Longfin Batfish", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Blackspotted Puffer", "Clown Triggerfish", "Dolphinfish", "", "Hawksbill Turtle", "Humphead Wrasse", "Indo-Pacific Leopard Shark", "", "Ocellated Eagle Ray", "Red Lionfish", "Sailfin Snapper", ""], 
 
         album: null, 
@@ -6115,7 +6115,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Thomson's Gazelle", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -6417,7 +6417,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -6941,7 +6941,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: ["African Savannah Elephant", ""], 
 
         album: null, 
@@ -7137,7 +7137,7 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -7257,7 +7257,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -7377,7 +7377,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -7918,7 +7918,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
         neutralRelationships: ["Ocean Sunfish", "Red Lionfish"], 
 
         album: null, 
@@ -8876,7 +8876,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: ["", "Red Deer", ""], 
 
         album: null, 
@@ -9062,7 +9062,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", ""], 
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -9247,8 +9247,8 @@ const animals = {
 
         colourmorphs: null, 
 
-        thrivingRelationships: [""], 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        thrivingRelationships: ["Pacific Bluefin Tuna"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -9370,7 +9370,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -10439,7 +10439,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", ""], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", ""], 
 
         album: null, 
 
@@ -11721,7 +11721,7 @@ const animals = {
         }, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -12620,7 +12620,7 @@ const animals = {
             }
         }, 
 
-        thrivingRelationships: ["Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "", "Springbok", "Thomson's Gazelle", ""], 
+        thrivingRelationships: ["Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Sable Antelope", "Springbok", "Thomson's Gazelle", ""], 
         neutralRelationships: null, 
 
         album: null, 
@@ -12984,7 +12984,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -13165,7 +13165,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -13377,6 +13377,1194 @@ const animals = {
         notes: "Revealed via Zoopedia Bundle#10 from 2026/08/25."
     }, 
 
+    // --- Zoopedia bundle#11 2026/09/01 --- 
+
+    // --- # 82 ---
+    eurasianBittern:{
+        name: "Eurasian Bittern", 
+        latin: "Botaurus stellaris", 
+        image: "/pz2/images/animals/eurasianBittern.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvYjgxMGNhYTgvQml0dGVybl9FdXJhc2lhbi5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxNDQwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiI3NmY0Njk0Yy02ZjZjLTQwNTktYWYxZS03ZDQ0YTczMWI4MjkifX0=", 
+        headshot: "/pz2/images/animal_headshots/eurasianBittern_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b810caa8/Bittern_Eurasian_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b810caa8/Bittern_Eurasian_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/b810caa8/Bittern_Eurasian_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/eurasian-bittern", 
+        wiki: "https://en.wikipedia.org/wiki/Eurasian_bittern", 
+   
+        class: "Aves", 
+        order: "Pelecaniformes", 
+        family: "Ardeidae", 
+        genus: "Botaurus", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.avian, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 1500, 
+        careerAccreditation: 2, 
+        franchiseAccreditation: 2, 
+    
+        nativeRange: [nativeRange.africa, nativeRange.europe, nativeRange.asia], 
+        biomes: [biomes.temperate, biomes.wetlands], 
+        nativeRangeMap: "Europe, Asia, Africa", 
+        wildlifeReserves: [wildlifeReserves.polandReserve], 
+        researchGate: wildlifeReserves.polandReserve, 
+        ecosystems: [ecosystems.lowlandMarsh, ecosystems.fenWetland], 
+        speciesRoles: [speciesRoles.predators, speciesRoles.aerialForagers], 
+        rolesRequired: null, 
+        releaseGroups: {
+            femaleGroup: {
+                name: "Maternal Family Group", 
+                females: 1, 
+                longevity: 15
+            }, 
+            solitaryMale: {
+                males: 1, 
+                longevity: 15
+            }, 
+            breedingPartners: {
+                males: 1, 
+                females: 1, 
+                fertility: 15, 
+                geneticDiversity: 50
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "None", 
+        socialGroup: socialGroup.group, 
+        offspringDispersal: offspringDispersal.none, 
+        matingSystem: matingSystem.polygynous, 
+        matingSeason: [matingSeason.spring], 
+        reproductionDifficulty: reproductionDifficulty.average, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 2, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 1, 
+        maxFemalesMixed: 1, 
+        maxFemalesBachelor: 1, 
+
+        offspringPerMating: {min: 3, max: 6}, 
+        preBirthMonths: 1, 
+        interbirthMonths: 12, 
+        juvenileYears: 1, 
+        adultYears: 7, 
+        elderlyYears: 3, 
+        maturityAge: 1, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 2, 
+        barrierHeight: 1, 
+        landArea: 40, 
+        landPerAddAdult: 40, 
+        shelterArea: 10, 
+        shelterPerAddAdult: 10, 
+        flyableArea: 20, 
+        flyablePerAddAdult: 20, 
+        waterArea: 25, 
+        waterPerAddAdult: 15, 
+
+        temperatureRange: {min: -6, max: 25}, 
+        plantCoverage: {min: 20, max: 60}, 
+        grassRange: null, 
+        grassLong: {min: 30, max: 100}, 
+        sandRange: {min: 0, max: 10}, 
+        soilRange: {min: 10, max: 30}, 
+        rockRange: {min: 0, max: 30}, 
+        waterloggedRange: {min: 20, max: 100}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Small Whole Fish", 
+        foodGrade1Cost: 191, 
+        foodGrade1CostJuv: 95.5, 
+        foodGrade2: "+ Freshwater Crustaceans", 
+        foodGrade2Cost: 264, 
+        foodGrade2CostJuv: 132, 
+
+        feeders: [feeders.foodTray, feeders.groundWaterFountain], 
+        shelters: [shelters.waterPlatformNestSmall, shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.bambooFeeder, foodEnrichment.blockofFrozenFish, foodEnrichment.slowFeeder], 
+        toyEnrichment: [toyEnrichment.mirrorMobile, toyEnrichment.platformFloats, toyEnrichment.rattle, toyEnrichment.sprinkler, toyEnrichment.tennisBall], 
+        animalTalk: conservationTopics.livesofBirdsTalk, 
+        evolutionTopic: conservationTopics.birdEvolution, 
+        animalTypesTopic: conservationTopics.flyingAnimals, 
+        activityPattern: conservationTopics.crepuscularBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.ecologicalRestoration], 
+        ambience: conservationTopics.wetlandEcosystemAmbience, 
+        diseases: [diseases.aspergillosis, diseases.avianHerpesvirus, diseases.avianInfluenza, diseases.avianTuberculosis, diseases.avipoxvirus, diseases.candidiasis, diseases.featherLice, diseases.mareksDisease, diseases.nematodiasis, diseases.newcastleDisease, diseases.salmonellosis, diseases.usutuVirus, diseases.westNileVirus], 
+
+        cohabitation: true, 
+        releasable: true, 
+        guestsEnter: true, 
+        burrower: false, 
+        nestingSites: true, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: true, 
+        brooding: true, 
+        nestbound: true, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: true, 
+        canFly: true, 
+        canWade: true, 
+        canSwim: true, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Coarse Sand", 
+                value: 20, 
+                valueType: "m²"
+            }, 
+            req2: {
+                requirement: "Reed", 
+                value: 15, 
+                valueType: "Objects"
+            }, 
+            req3: {
+                requirement: "Food Grade 2", 
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Sprinkler", 
+                value: 2, 
+                valueType: "Objects"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Tan body with brown markings"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Teased on 2026/08/27 with 'Guess the Animal' and revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 83 ---
+    sableAntelope:{
+        name: "Sable Antelope", 
+        latin: "Hippotragus niger", 
+        image: "/pz2/images/animals/sableAntelope.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMmJmYjQwN2YvQW50ZWxvcGVfU2FibGUuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo4NX0sInRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6MTQ0MCwiZml0IjoiY29udGFpbiJ9LCJ2ZXJzaW9uIjoiNzZmNDY5NGMtNmY2Yy00MDU5LWFmMWUtN2Q0NGE3MzFiODI5In19", 
+        headshot: "/pz2/images/animal_headshots/sableAntelope_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/2bfb407f/Antelope_Sable_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/2bfb407f/Antelope_Sable_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/2bfb407f/Antelope_Sable_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/sable-antelope", 
+        wiki: "https://en.wikipedia.org/wiki/Sable_antelope", 
+   
+        class: "Mammalia", 
+        order: "Artiodactyla", 
+        family: "Hippotraginae", 
+        genus: "Hippotragus", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitat, enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 2000, 
+        careerAccreditation: 1, 
+        franchiseAccreditation: 2, 
+
+        nativeRange: [nativeRange.africa], 
+        biomes: [biomes.grassland], 
+        nativeRangeMap: "Africa", 
+        wildlifeReserves: [wildlifeReserves.greatRiftValleyReserve, wildlifeReserves.tanzaniaReserve], 
+        researchGate: wildlifeReserves.greatRiftValleyReserve, 
+        ecosystems: [ecosystems.grassland, ecosystems.savannah], 
+        speciesRoles: [speciesRoles.terrestrialSeedDispersers, speciesRoles.mediumPrey, speciesRoles.lowBrowsers], 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Mixed Herd", 
+                males: 1, 
+                females: 6, 
+                geneticDiversity: 20
+            }, 
+            maleGroup: {
+                name: "Male Bachelor Herd", 
+                males: 3, 
+                longevity: 15
+            }, 
+            femaleGroup: {
+                females: 6, 
+                longevity: 15
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "Dominant male bull, female family hierarchy", 
+        socialGroup: socialGroup.herd, 
+        offspringDispersal: offspringDispersal.maleOffspring, 
+        matingSystem: matingSystem.polygynous, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.veryEasy, 
+
+        groupSizeMin: 3, 
+        groupMixedMax: 11, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 6, 
+        maxFemalesMixed: 10, 
+        maxFemalesBachelor: 11, 
+
+        offspringPerMating: {min: 1, max: 1}, 
+        preBirthMonths: 8.5, 
+        interbirthMonths: 3, 
+        juvenileYears: 1, 
+        adultYears: 13, 
+        elderlyYears: 7, 
+        maturityAge: 1.5, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 2, 
+        barrierHeight: 1.25, 
+        landArea: 450, 
+        landPerAddAdult: 60, 
+        shelterArea: 12.5, 
+        shelterPerAddAdult: 12.5, 
+
+        temperatureRange: {min: 14, max: 36}, 
+        plantCoverage: {min: 0, max: 30}, 
+        grassRange: {min: 30, max: 100}, 
+        grassLong: {min: 25, max: 100}, 
+        sandRange: {min: 0, max: 30}, 
+        soilRange: {min: 10, max: 40}, 
+        rockRange: {min: 0, max: 20}, 
+        waterloggedRange: {min: 0, max: 0}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Hay", 
+        foodGrade1Cost: 244, 
+        foodGrade1CostJuv: 122, 
+        foodGrade2: "Herbivore Pellets", 
+        foodGrade2Cost: 334, 
+        foodGrade2CostJuv: 167, 
+
+        feeders: [feeders.foodTrough, feeders.wallFeeder, feeders.groundWaterFountain, feeders.waterPipe], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.barrelFeederHanging, foodEnrichment.barrelFeederLarge, foodEnrichment.grazingBallFeeder, foodEnrichment.hangingGrazerFeeder, foodEnrichment.melonFeeder, foodEnrichment.scarecrowFeeder], 
+        toyEnrichment: [toyEnrichment.grabBall, toyEnrichment.largeBall, toyEnrichment.mudBath, toyEnrichment.plantScreen, toyEnrichment.rubbingPillar], 
+        animalTalk: conservationTopics.theAnimalKingdomTalk, 
+        evolutionTopic: conservationTopics.mammalEvolution, 
+        animalTypesTopic: conservationTopics.walkingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.savannahEcosystemAmbience, 
+        diseases: [diseases.avianInfluenza, diseases.bordetellosis, diseases.botulismToxicosis, diseases.campylobacteriosis, diseases.cowpoxVirus, diseases.footAndMouthDisease, diseases.listeriosis, diseases.mrsa, diseases.rotavirus, diseases.salmonellosis, diseases.tetanus, diseases.tularemia], 
+
+        cohabitation: true, 
+        releasable: true, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: true, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: true, 
+        canSwim: true, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Grass", 
+                value: 10, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Spreading Crown", 
+                value: 5, 
+                valueType: "Objects"
+            }, 
+            req3: {
+                requirement: "Food Grade 2", 
+            }, 
+            req4: {
+                requirement: "Rocks", 
+                value: 4, 
+                valueType: "Objects"
+            }, 
+            req5: {
+                requirement: "African Savannah Social Group", 
+                value: 1, 
+                valueType: "Species"
+            }
+        }, 
+
+        standardCoat: {
+            standardMale: {
+                name: "Standard", 
+                description: "Male: Black coat with white markings"
+            }, 
+            standardFemale: {
+                name: "Standard", 
+                description: "Female: Red-brown coat with white markings"
+            }, 
+            standardFemaleLight: {
+                name: "Standard", 
+                description: "Female: Tan coat with white markings"
+            }, 
+            standardFemaleDark: {
+                name: "Standard", 
+                description: "Female: Dark brown coat with white markings"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: ["Black Wildebeest", "Blue Wildebeest", "Cape Buffalo", "", "", "Gemsbok", "Masai Giraffe", "", "Plains Zebra", "Reticulated Giraffe", "Springbok", "Thomson's Gazelle", ""], 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 84 ---
+    ringTailedLemur:{
+        name: "Ring-Tailed Lemur", 
+        latin: "Lemur catta", 
+        image: "/pz2/images/animals/ringTailedLemur.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMjkzYWM3NWEvTGVtdXJfUmluZ1RhaWxlZC5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxNDQwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiI3NmY0Njk0Yy02ZjZjLTQwNTktYWYxZS03ZDQ0YTczMWI4MjkifX0=", 
+        headshot: "/pz2/images/animal_headshots/ringTailedLemur_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/293ac75a/Lemur_RingTailed_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/293ac75a/Lemur_RingTailed_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/293ac75a/Lemur_RingTailed_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/ring-tailed-lemur", 
+        wiki: "https://en.wikipedia.org/wiki/Ring-tailed_lemur", 
+   
+        class: "Mammalia", 
+        order: "Primates", 
+        family: "Lemuridae", 
+        genus: "Lemur", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.nonPredatory, 
+        conservation: conservation.endangered, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 1, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.africa], 
+        biomes: [biomes.tropical], 
+        nativeRangeMap: "Africa", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Family Group", 
+                males: 2, 
+                females: 3, 
+                fertility: 15, 
+                geneticDiversity: 20
+            }
+        }, 
+
+        temperament: temperament.confident, 
+        dominance: "Matriarchal", 
+        socialGroup: socialGroup.troop, 
+        offspringDispersal: offspringDispersal.maleOffspring, 
+        matingSystem: matingSystem.promiscuous, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 3, 
+        groupMixedMax: 30, 
+        maxMalesMixed: 29, 
+        maxMalesBachelor: 30, 
+        maxFemalesMixed: 29, 
+        maxFemalesBachelor: 30, 
+
+        offspringPerMating: {min: 1, max: 1}, 
+        preBirthMonths: 4.4, 
+        interbirthMonths: 8, 
+        juvenileYears: 3, 
+        adultYears: 13, 
+        elderlyYears: 11, 
+        maturityAge: 3, 
+        sterilityAge: 16, 
+
+        barrierStrength: 2, 
+        barrierHeight: 3, 
+        landArea: 210, 
+        landPerAddAdult: 8, 
+        shelterArea: 2, 
+        shelterPerAddAdult: 2, 
+        climbableArea: 20, 
+        climbablePerAddAdult: 4, 
+
+        temperatureRange: {min: 18, max: 33}, 
+        plantCoverage: {min: 10, max: 100}, 
+        grassRange: null, 
+        grassShort: {min: 10, max: 40}, 
+        sandRange: {min: 0, max: 20}, 
+        soilRange: {min: 10, max: 80}, 
+        rockRange: {min: 0, max: 40}, 
+        waterloggedRange: {min: 0, max: 10}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Leafy Greens and Vegetables", 
+        foodGrade1Cost: 280, 
+        foodGrade1CostJuv: 140, 
+        foodGrade2: "+ Nutritionally Complete Biscuits", 
+        foodGrade2Cost: 378, 
+        foodGrade2CostJuv: 189, 
+
+        feeders: [feeders.arborealFeedingPlatform, feeders.groundWaterFountain], 
+        shelters: [shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.fruitSpikeTree, foodEnrichment.melonFeeder, foodEnrichment.suspendedForager, foodEnrichment.suspendedPerchFeeder, foodEnrichment.suspendedPuzzleFeeder], 
+        toyEnrichment: [toyEnrichment.cardboardBox, toyEnrichment.musicalKeyboard, toyEnrichment.tennisBall], 
+        animalTalk: conservationTopics.theAnimalKingdomTalk, 
+        evolutionTopic: conservationTopics.mammalEvolution, 
+        animalTypesTopic: null, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.deforestation, conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+        diseases: [diseases.avianInfluenza, diseases.bordetellosis, diseases.botulismToxicosis, diseases.campylobacteriosis, diseases.cowpoxVirus, diseases.glanders, diseases.hepatitisA, diseases.listeriosis, diseases.mpox, diseases.qFever, diseases.rotavirus, diseases.salmonellosis, diseases.simianHaemorrhagicFever, diseases.tetanus, diseases.tularemia], 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: true, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: true, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: true, 
+        canClimb: true, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Climbable", 
+                value: 18, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Fruit Bearing Tree", 
+                value: 3, 
+                valueType: "Objects"
+            }, 
+            req3: {
+                requirement: "Food Grade 2", 
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Climbing Area", 
+                value: 90, 
+                valueType: "m²"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Grey-brown fur, white and black ringed tail"
+            }, 
+            standardLight: {
+                name: "Standard", 
+                description: "Light grey fur, white and black ringed tail"
+            }, 
+            standardDark: {
+                name: "Standard", 
+                description: "Dark grey fur, white and black ringed tail"
+            }
+        }, 
+
+        colourmorphs: {
+            leucistic: {
+                name: "Leucistic", 
+                description: "Leucistic: White fur, white and black ringed rail", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/293ac75a/Lemur_RingTailed_headshot_Albino.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Golden Lion Tamarin"], 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 85 ---
+    komodoDragon:{
+        name: "Komodo Dragon", 
+        latin: "Varanus komodoensis", 
+        image: "/pz2/images/animals/komodoDragon.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMDhhZmJjNWQvTGl6YXJkX0tvbW9kb0RyYWdvbi5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxNDQwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiI3NmY0Njk0Yy02ZjZjLTQwNTktYWYxZS03ZDQ0YTczMWI4MjkifX0=", 
+        headshot: "/pz2/images/animal_headshots/komodoDragon_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/08afbc5d/Lizard_KomodoDragon_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/08afbc5d/Lizard_KomodoDragon_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/08afbc5d/Lizard_KomodoDragon_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/komodo-dragon", 
+        wiki: "https://en.wikipedia.org/wiki/Komodo_dragon", 
+   
+        class: "Reptilia", 
+        order: "Squamata", 
+        family: "Varanidae", 
+        genus: "Varanus", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.habitat, enclosureTypes.habitatClimbProof, enclosureTypes.habitatRoofed], 
+        cohabitationOptions: cohabitationOptions.none, 
+        conservation: conservation.endangered, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 4, 
+        franchiseAccreditation: 4, 
+
+        nativeRange: [nativeRange.asia], 
+        biomes: [biomes.tropical, biomes.wetlands, biomes.mangrove], 
+        nativeRangeMap: "Southeast Asia", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            solitaryMale: {
+                males: 1, 
+                longevity: 30, 
+                immunity: 20
+            }, 
+            solitaryFemale: {
+                females: 1, 
+                longevity: 30, 
+                immunity: 20
+            }
+        }, 
+
+        temperament: temperament.confident, 
+        dominance: "Feeding order based on size", 
+        socialGroup: socialGroup.group, 
+        offspringDispersal: offspringDispersal.none, 
+        matingSystem: matingSystem.promiscuous, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.veryDifficult, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 2, 
+        maxMalesMixed: 1, 
+        maxMalesBachelor: 1, 
+        maxFemalesMixed: 1, 
+        maxFemalesBachelor: 2, 
+
+        offspringPerMating: {min: 1, max: 4}, 
+        preBirthMonths: 8, 
+        interbirthMonths: 11, 
+        juvenileYears: 8, 
+        adultYears: 15, 
+        elderlyYears: 7, 
+        maturityAge: 8, 
+        sterilityAge: "Death", 
+
+        barrierStrength: 2, 
+        barrierHeight: 1, 
+        landArea: 285, 
+        landPerAddAdult: 285, 
+        shelterArea: 25, 
+        shelterPerAddAdult: 25, 
+        waterArea: 15, 
+        waterPerAddAdult: 15, 
+        diveDepth: 3, 
+
+        temperatureRange: {min: 18, max: 33}, 
+        plantCoverage: {min: 10, max: 40}, 
+        grassRange: {min: 0, max: 50}, 
+        sandRange: {min: 0, max: 40}, 
+        soilRange: {min: 30, max: 100}, 
+        rockRange: {min: 0, max: 30}, 
+        waterloggedRange: {min: 0, max: 10}, 
+        snowRange: {min: 0, max: 0}, 
+
+        foodGrade1: "Nutritionally Complete Meat", 
+        foodGrade1Cost: 353, 
+        foodGrade1CostJuv: 176.5, 
+        foodGrade2: "+ Small Carcasses", 
+        foodGrade2Cost: 499, 
+        foodGrade2CostJuv: 249.5, 
+
+        feeders: [feeders.foodTray, feeders.groundWaterFountain], 
+        shelters: [shelters.moundNestLarge, shelters.jettyBeddingPlatform, shelters.habitatBedding, shelters.habitatBeddingLeaves], 
+        foodEnrichment: [foodEnrichment.bambooFeeder, foodEnrichment.blockofFrozenFish, foodEnrichment.frozenBloodPumpkin, foodEnrichment.restraintFeeder, foodEnrichment.ribbedFeeder], 
+        toyEnrichment: [toyEnrichment.bloodScentMarker, toyEnrichment.mudBath, toyEnrichment.platformFloats, toyEnrichment.preyScentedSack, toyEnrichment.rubberDuck, toyEnrichment.rubbingPad, toyEnrichment.rubbingPadBark, toyEnrichment.smallBall, toyEnrichment.smallIceBall, toyEnrichment.submarineBuoy], 
+        animalTalk: conservationTopics.herpetologyTalk, 
+        evolutionTopic: conservationTopics.reptileEvolution, 
+        animalTypesTopic: conservationTopics.walkingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.climateChange, conservationTopics.foodScarcity], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+        diseases: [diseases.amoebiasis, diseases.avianTuberculosis, diseases.campylobacteriosis, diseases.nematodiasis, diseases.salmonellosis, diseases.ulcerativeDermatitis, diseases.ulcerativeStomatitis], 
+
+        cohabitation: false, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: true, 
+        groupDivision: false, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: true, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: true, 
+        canSwim: true, 
+        canDive: true, 
+
+        thrivingRequirements: {
+            req1: {
+                requirement: "Restraint Feeder", 
+                value: 2, 
+                valueType: "Objects"
+            }, 
+            req2: {
+                requirement: "Soil", 
+                value: 30, 
+                valueType: "m²"
+            }, 
+            req3: {
+                requirement: "Food Grade 2", 
+            }, 
+            req4: {
+                requirement: "Native Plants", 
+                value: 50, 
+                valueType: "%"
+            }, 
+            req5: {
+                requirement: "Deep Water Surface Area", 
+                value: 40, 
+                valueType: "m²"
+            }
+        }, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Dull dark brown scaled skin"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 86 ---
+    pacificBluefinTuna:{
+        name: "Pacific Bluefin Tuna", 
+        latin: "Thunnus orientalis", 
+        image: "/pz2/images/animals/pacificBluefinTuna.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvOGY1NTc5ZTEvVHVuYV9QYWNpZmljQmx1ZWZpbi5qcGciLCJlZGl0cyI6eyJ3ZWJwIjp7InF1YWxpdHkiOjg1fSwidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoxNDQwLCJmaXQiOiJjb250YWluIn0sInZlcnNpb24iOiI3NmY0Njk0Yy02ZjZjLTQwNTktYWYxZS03ZDQ0YTczMWI4MjkifX0=", 
+        headshot: "/pz2/images/animal_headshots/pacificBluefinTuna_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8f5579e1/Tuna_PacificBluefin_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8f5579e1/Tuna_PacificBluefin_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/8f5579e1/Tuna_PacificBluefin_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/pacific-bluefin-tuna", 
+        wiki: "https://en.wikipedia.org/wiki/pacific_bluefin_tuna", 
+   
+        class: "Actinopterygii", 
+        order: "Scombriformes", 
+        family: "Scombridae", 
+        genus: "Thunnus", 
+
+        DLC: DLC.basegame, 
+        form: form.collective, 
+        type: types.aquatic, 
+        enclosure: [enclosures.habitat], 
+        enclosureTypes: [enclosureTypes.aquarium], 
+        cohabitationOptions: cohabitationOptions.selectSpecies, 
+        conservation: conservation.nearThreatened, 
+  
+        maxAnimalAppeal: 2000, 
+        careerAccreditation: 4, 
+        franchiseAccreditation: 4, 
+
+        nativeRange: [nativeRange.pacificOcean], 
+        biomes: [biomes.openSea], 
+        nativeRangeMap: "Pacific Ocean", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            mixedGroup: {
+                name: "Mixed Shoal", 
+                animals: 1, 
+                shoalHealth: 45
+            }
+        }, 
+
+        temperament: temperament.shy, 
+        dominance: "None", 
+        socialGroup: socialGroup.shoal, 
+        collectiveAquarium: {min: 10, max: 30}, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 5, 
+
+        preBirthMonths: 0.1, 
+        interbirthMonths: 11, 
+        juvenileYears: 5, 
+        adultYears: 21, 
+        elderlyYears: 15, 
+        maturityAge: 5, 
+        sterilityAge: "Death", 
+
+        deepWaterArea: 200, 
+        deepWaterPerAddAdult: 60, 
+
+        temperatureRange: {min: 17, max: 26}, 
+        plantCoverage: {min: 0, max: 10}, 
+
+        foodGrade1: "Fish Cuts", 
+        foodGrade1Cost: 278, 
+        foodGrade2: "+ Squid", 
+        foodGrade2Cost: 392, 
+
+        salinity: [salinity.saltwater], 
+        feeders: [feeders.aquaticFeederFish], 
+        animalTalk: conservationTopics.underwaterLifeTalk, 
+        evolutionTopic: conservationTopics.rayfinnedFishEvolution, 
+        animalTypesTopic: conservationTopics.swimmingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.piscivoreDiet, 
+        conservationThreats: [conservationTopics.overexploitation], 
+        ambience: conservationTopics.oceanEcosystemAmbience, 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: true, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: false, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: true, 
+        canDive: true, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Blue-black back and fins, silver body and yellow dorsal spines"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocellated Eagle Ray", "Pacific Sardine", "Palette Surgeonfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 87 ---
+    bluespineUnicornfish:{
+        name: "Bluespine Unicornfish", 
+        latin: "Naso unicornis", 
+        image: "/pz2/images/animals/bluespineUnicornfish.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvNDkwOTYyNGIvVW5pY29ybmZpc2hfQmx1ZXNwaW5lLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjE0NDAsImZpdCI6ImNvbnRhaW4ifSwidmVyc2lvbiI6Ijc2ZjQ2OTRjLTZmNmMtNDA1OS1hZjFlLTdkNDRhNzMxYjgyOSJ9fQ==", 
+        headshot: "/pz2/images/animal_headshots/bluespineUnicornfish_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/4909624b/Unicornfish_Bluespine_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/4909624b/Unicornfish_Bluespine_map.png", 
+        illustration: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/4909624b/Unicornfish_Bluespine_illustration.jpg", 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/bluespine-unicornfish", 
+        wiki: "https://en.wikipedia.org/wiki/Bluespine_unicornfish", 
+   
+        class: "Actinopterygii", 
+        order: "Acanthuriformes", 
+        family: "Acanthuridae", 
+        genus: "Naso", 
+
+        DLC: DLC.basegame, 
+        form: form.collective, 
+        type: types.aquatic, 
+        enclosure: [enclosures.habitat, enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.aquarium, enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge], 
+        exhibitTerrain: [exhibitTerrain.aquaticFull, exhibitTerrain.aquaticHalf, exhibitTerrain.aquaticQuarter], 
+        cohabitationOptions: cohabitationOptions.selectSpecies, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 1000, 
+        careerAccreditation: 1, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.indianOcean, nativeRange.pacificOcean], 
+        biomes: [biomes.reef], 
+        nativeRangeMap: "Indo-Pacific reefs and coasts", 
+        wildlifeReserves: null, 
+        researchGate: null, 
+        ecosystems: null, 
+        speciesRoles: null, 
+        rolesRequired: null, 
+        releaseGroups: {
+            name: {
+                name: "Mixed Shoal", 
+                animals: 1, 
+                shoalHealth: 30
+            }
+        }, 
+
+        temperament: temperament.neutral, 
+        dominance: "None", 
+        socialGroup: socialGroup.shoal, 
+        collectiveExhibit: {min: 1, max: 6}, 
+        collectiveAquarium: {min: 10, max: 20}, 
+        matingSeason: [matingSeason.summer], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 5, 
+
+        preBirthMonths: 0.1, 
+        interbirthMonths: 11, 
+        juvenileYears: 4, 
+        adultYears: 51, 
+        elderlyYears: 55, 
+        maturityAge: 4, 
+        sterilityAge: "Death", 
+
+        deepWaterArea: 50, 
+        deepWaterPerAddAdult: 15, 
+
+        temperatureRange: {min: 24, max: 29}, 
+        plantCoverage: {min: 20, max: 60}, 
+
+        foodGrade1: "Algae Pellets", 
+        foodGrade1Cost: 116, 
+        foodGrade2: "+ Blanched Vegetables", 
+        foodGrade2Cost: 158, 
+
+        salinity: [salinity.saltwater], 
+        feeders: [feeders.aquaticFeederFlakes], 
+        animalTalk: conservationTopics.underwaterLifeTalk, 
+        evolutionTopic: conservationTopics.rayfinnedFishEvolution, 
+        animalTypesTopic: conservationTopics.swimmingAnimals, 
+        activityPattern: conservationTopics.diurnalBehaviour, 
+        animalDiet: conservationTopics.herbivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.overexploitation], 
+        ambience: conservationTopics.reefEcosystemAmbience, 
+
+        cohabitation: true, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: true, 
+        spawning: false, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: false, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: true, 
+        canDive: true, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Silvery-grey body with blue markings"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 88 ---
+    desertHornedViper:{
+        name: "Desert Horned Viper", 
+        latin: "Cerastes cerastes", 
+        image: "/pz2/images/animals/desertHornedViper.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvMTkzMWY1NjEvVmlwZXJfRGVzZXJ0SG9ybmVkLmpwZyIsImVkaXRzIjp7IndlYnAiOnsicXVhbGl0eSI6ODV9LCJ0b0Zvcm1hdCI6IndlYnAiLCJyZXNpemUiOnsid2lkdGgiOjE0NDAsImZpdCI6ImNvbnRhaW4ifSwidmVyc2lvbiI6Ijc2ZjQ2OTRjLTZmNmMtNDA1OS1hZjFlLTdkNDRhNzMxYjgyOSJ9fQ==", 
+        headshot: "/pz2/images/animal_headshots/desertHornedViper_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/1931f561/Viper_DesertHorned_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/1931f561/Viper_DesertHorned_map.png", 
+        illustration: null, 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/desert-horned-viper", 
+        wiki: "https://en.wikipedia.org/wiki/Cerastes_cerastes", 
+   
+        class: "Reptilia", 
+        order: "Squamata", 
+        family: "Viperidae", 
+        genus: "Cerastes", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.xericShallow, exhibitTerrain.xericDeep], 
+        cohabitationOptions: cohabitationOptions.none, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 2500, 
+        careerAccreditation: 4, 
+        franchiseAccreditation: 4, 
+
+        nativeRange: [nativeRange.africa, nativeRange.asia], 
+        biomes: [biomes.desert], 
+        nativeRangeMap: "Africa, Asia", 
+
+        dominance: "None", 
+        socialGroup: null, 
+        matingSeason: [matingSeason.spring], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 4, 
+
+        offspringPerMating: {min: 1, max: 3}, 
+        preBirthMonths: 2.2, 
+        interbirthMonths: 10, 
+        juvenileYears: 2, 
+        adultYears: 12, 
+        elderlyYears: 18, 
+        maturityAge: 2, 
+        sterilityAge: "Death", 
+
+        temperatureRange: {min: 23, max: 31}, 
+        humidityRange: {min: 15, max: 25}, 
+
+        foodGrade1: null, 
+        foodGrade1Cost: 225, 
+        foodGrade1CostJuv: null, 
+
+        animalTalk: conservationTopics.herpetologyTalk, 
+        evolutionTopic: conservationTopics.reptileEvolution, 
+        animalTypesTopic: null, 
+        activityPattern: conservationTopics.nocturnalBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: [conservationTopics.poachingAndTheExoticPetTrade], 
+        ambience: conservationTopics.desertEcosystemAmbience, 
+
+        cohabitation: false, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: true, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Sandy scaled skin with brown markings"
+            }
+        }, 
+
+        colourmorphs: null, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+    // --- # 89 ---
+    yellowAnaconda:{
+        name: "Yellow Anaconda", 
+        latin: "Eunectes notaeus", 
+        image: "/pz2/images/animals/yellowAnaconda.webp", 
+        imageURL: "https://image-service.zaonce.net/eyJidWNrZXQiOiJmcm9udGllci1wbGF0Zm9ybS1ob3N0aW5nIiwia2V5Ijoid2Vic2l0ZXMvcGxhbmV0LXpvby0yL2FuaW1hbHMvNTE4YWM4M2YvQ29uc3RyaWN0b3JfWWVsbG93QW5hY29uZGEuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo4NX0sInRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6MTQ0MCwiZml0IjoiY29udGFpbiJ9LCJ2ZXJzaW9uIjoiNzZmNDY5NGMtNmY2Yy00MDU5LWFmMWUtN2Q0NGE3MzFiODI5In19", 
+        headshot: "/pz2/images/animal_headshots/yellowAnaconda_headshot.png", 
+        headshotURL: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/518ac83f/Constrictor_YellowAnaconda_headshot.png", 
+        map: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/518ac83f/Constrictor_YellowAnaconda_map.png", 
+        illustration: null, 
+        zoopedia: "https://www.planetzoogame.com/2/zoopedia/yellow-anaconda", 
+        wiki: "https://en.wikipedia.org/wiki/Yellow_anaconda", 
+   
+        class: "Reptilia", 
+        order: "Squamata", 
+        family: "Boidae", 
+        genus: "Eunectes", 
+
+        DLC: DLC.basegame, 
+        form: form.individual, 
+        type: types.terrestrial, 
+        enclosure: [enclosures.exhibit], 
+        enclosureTypes: [enclosureTypes.exhibitBoxAngledLarge, enclosureTypes.exhibitCylinderLarge, enclosureTypes.exhibitBoxLarge, enclosureTypes.exhibitCylinderSmall, enclosureTypes.exhibitBoxSmall], 
+        exhibitTerrain: [exhibitTerrain.rainforestDry, exhibitTerrain.rainforestWet], 
+        cohabitationOptions: cohabitationOptions.none, 
+        conservation: conservation.leastConcern, 
+  
+        maxAnimalAppeal: 3000, 
+        careerAccreditation: 1, 
+        franchiseAccreditation: 1, 
+
+        nativeRange: [nativeRange.southAmerica], 
+        biomes: [biomes.grassland, biomes.wetlands], 
+        nativeRangeMap: "South America", 
+
+        dominance: "None", 
+        socialGroup: null, 
+        matingSeason: [matingSeason.spring], 
+        reproductionDifficulty: reproductionDifficulty.easy, 
+
+        groupSizeMin: 1, 
+        groupMixedMax: 2, 
+
+        offspringPerMating: {min: 1, max: 1}, 
+        preBirthMonths: 6, 
+        interbirthMonths: 6, 
+        juvenileYears: 3, 
+        adultYears: 12, 
+        elderlyYears: 23, 
+        maturityAge: 3, 
+        sterilityAge: "Death", 
+
+        temperatureRange: {min: 25, max: 30}, 
+        humidityRange: {min: 80, max: 90}, 
+
+        foodGrade1: null, 
+        foodGrade1Cost: 225, 
+        foodGrade1CostJuv: null, 
+
+        animalTalk: conservationTopics.herpetologyTalk, 
+        evolutionTopic: conservationTopics.reptileEvolution, 
+        animalTypesTopic: null, 
+        activityPattern: conservationTopics.nocturnalBehaviour, 
+        animalDiet: conservationTopics.carnivoreDiet, 
+        conservationThreats: [conservationTopics.habitatLoss, conservationTopics.traditionalMedicine], 
+        ambience: conservationTopics.rainforestEcosystemAmbience, 
+
+        cohabitation: false, 
+        releasable: false, 
+        guestsEnter: false, 
+        burrower: false, 
+        nestingSites: false, 
+        groupDivision: false, 
+        spawning: true, 
+        pregnancy: false, 
+        eggLaying: false, 
+        brooding: false, 
+        nestbound: false, 
+        canMoveOnLand: true, 
+        canJump: false, 
+        canClimb: false, 
+        canFly: false, 
+        canWade: false, 
+        canSwim: false, 
+        canDive: false, 
+
+        standardCoat: {
+            standard: {
+                name: "Standard", 
+                description: "Yellow body with black markings"
+            }
+        }, 
+
+        colourmorphs: {
+            albino: {
+                name: "Albino", 
+                description: "Albino: White body with yellow markings", 
+                icon: "https://hosting.zaonce.net/websites/planet-zoo-2/animals/518ac83f/Constrictor_YellowAnaconda_headshot_Albino.png"
+            }
+        }, 
+
+        thrivingRelationships: null, 
+        neutralRelationships: null, 
+
+        album: null, 
+
+        notes: "Revealed via Zoopedia Bundle#11 from 2026/09/01."
+    }, 
+
 // --- DELUXE DLC ANIMALS ---
 
     // --- # 131 ---
@@ -13406,7 +14594,7 @@ const animals = {
         conservation: conservation.leastConcern, 
   
         maxAnimalAppeal: 5500, 
-        careerAccreditation: 4, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.africa, nativeRange.europe, nativeRange.asia, nativeRange.northAmerica], 
@@ -13577,7 +14765,7 @@ const animals = {
         conservation: conservation.endangered, 
   
         maxAnimalAppeal: 2500, 
-        careerAccreditation: 3, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.southAmerica], 
@@ -13724,7 +14912,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["", "Toco Toucan"], 
+        neutralRelationships: ["Ring-Tailed Lemur", "Toco Toucan"], 
 
         album: null, 
 
@@ -13757,7 +14945,7 @@ const animals = {
         conservation: conservation.criticallyEndangered, 
   
         maxAnimalAppeal: 7000, 
-        careerAccreditation: 4, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.atlanticOcean, nativeRange.indianOcean, nativeRange.pacificOcean], 
@@ -13944,7 +15132,7 @@ const animals = {
         conservation: conservation.leastConcern, 
   
         maxAnimalAppeal: 1000, 
-        careerAccreditation: 3, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.indianOcean, nativeRange.pacificOcean], 
@@ -14031,7 +15219,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Blue and Gold Fusilier", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -14065,7 +15253,7 @@ const animals = {
         conservation: conservation.leastConcern, 
   
         maxAnimalAppeal: 1000, 
-        careerAccreditation: 2, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.indianOcean, nativeRange.pacificOcean], 
@@ -14154,7 +15342,7 @@ const animals = {
         colourmorphs: null, 
 
         thrivingRelationships: null, 
-        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
+        neutralRelationships: ["Blackspotted Puffer", "Blacktip Reef Shark", "Bluespine Unicornfish", "", "Clown Triggerfish", "Dolphinfish", "", "Golden Trevally", "Great Hammerhead", "Hawksbill Turtle", "Humphead Wrasse", "", "Indo-Pacific Leopard Shark", "Indo-Pacific Sergeant", "", "Longfin Batfish", "Ocean Sunfish", "Ocellated Eagle Ray", "Pacific Bluefin Tuna", "Pacific Sardine", "Palette Surgeonfish", "Red Lionfish", "Sailfin Snapper", "", "Schooling Bannerfish", "", "Yellow Tang"], 
 
         album: null, 
 
@@ -14188,7 +15376,7 @@ const animals = {
         conservation: conservation.criticallyEndangered, 
   
         maxAnimalAppeal: 3000, 
-        careerAccreditation: 2, 
+        careerAccreditation: 1, 
         franchiseAccreditation: 1, 
 
         nativeRange: [nativeRange.northAmerica], 

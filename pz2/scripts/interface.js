@@ -279,7 +279,10 @@ function buildAnimalModal(animal, allAnimals) {
     };
     const formatAdultGroup = (min, max) => {
         if (!modalHasValue(max) || Number(max) === 0) return "";
-        return `${modalHasValue(min) ? min : 0} - ${max}`;
+        const minimum = modalHasValue(min) ? min : 0;
+        return Number(minimum) === Number(max)
+            ? String(minimum)
+            : `${minimum} - ${max}`;
     };
     const areaHTML = habitatAreaProperties.map(([areaKey, adultKey, label, icon]) => {
         const area = animal[areaKey];
@@ -308,7 +311,11 @@ function buildAnimalModal(animal, allAnimals) {
     }).join("");
     const salinityValues = modalList(animal.salinity);
     const salinityHTML = salinityValues.length
-        ? `<span class="animal-modal-salinity"><span class="animal-modal-tooltip" data-tooltip="Salinity">${modalIcon("/pz2/images/icons/icons_enclosure_salinity.svg", "Salinity")}</span><span class="animal-modal-salinity-values">${salinityValues.map((value, index) => `<span class="animal-modal-salinity-item"><span class="animal-modal-tooltip" data-tooltip="${escapeModalHTML(value.description || modalValueName(value))}">${escapeModalHTML(modalValueName(value))}</span>${index < salinityValues.length - 1 ? "," : ""}</span>`).join("")}</span></span>`
+        ? `<span class="animal-modal-salinity"><span class="animal-modal-tooltip" data-tooltip="Salinity">${modalIcon("/pz2/images/icons/icons_enclosure_salinity.svg", "Salinity")}</span><span class="animal-modal-salinity-values">${salinityValues.map((value, index) => {
+            const name = modalValueName(value);
+            const tooltip = value.description ? `${name}: ${value.description}` : name;
+            return `<span class="animal-modal-salinity-item"><span class="animal-modal-tooltip" data-tooltip="${escapeModalHTML(tooltip)}">${escapeModalHTML(name)}</span>${index < salinityValues.length - 1 ? "," : ""}</span>`;
+        }).join("")}</span></span>`
         : "";
 
     const enclosureTypes = modalList(animal.enclosureTypes).map(modalValueName).filter(Boolean);
@@ -316,9 +323,12 @@ function buildAnimalModal(animal, allAnimals) {
     const litterSizeHTML = animal.offspringPerMating
         && modalHasValue(animal.offspringPerMating.min)
         && modalHasValue(animal.offspringPerMating.max)
-        ? simpleDetail("Litter Size", Number(animal.offspringPerMating.min) === Number(animal.offspringPerMating.max)
+        ? simpleDetail(typeLabel === "Avian" ? "Clutch Size" : "Litter Size", Number(animal.offspringPerMating.min) === Number(animal.offspringPerMating.max)
             ? animal.offspringPerMating.min
             : `${animal.offspringPerMating.min} - ${animal.offspringPerMating.max}`)
+        : "";
+    const offspringDispersalHTML = animal.offspringDispersal
+        ? `<span class="animal-modal-detail-pair animal-modal-tooltip" data-tooltip="${escapeModalHTML(animal.offspringDispersal.description || "")}">Offspring Dispersal: ${modalDisplay(animal.offspringDispersal)}</span>`
         : "";
     const lifespanStages = [
         ["Juvenile", animal.juvenileYears, "juvenile"],
@@ -433,7 +443,7 @@ function buildAnimalModal(animal, allAnimals) {
         `<span class="animal-modal-research-award animal-modal-tooltip" data-tooltip="${escapeModalHTML(tooltip)}">${modalIcon(icon, label, "animal-modal-research-icon")}<span>${escapeModalHTML(label)}</span></span>`;
     const researchGateHTML = () => {
         const reserveName = modalValueName(animal.researchGate);
-        return `<span class="animal-modal-research-award animal-modal-research-gate animal-modal-tooltip" data-tooltip="Establish an Observation Network and release this species"><span class="animal-modal-research-gate-heading">${modalIcon("/pz2/images/icons/icons_tierUnlock.svg", "Research Gate", "animal-modal-research-icon")}<span>Research Gate:</span></span><span class="animal-modal-research-gate-name">${escapeModalHTML(reserveName)}</span></span>`;
+        return `<span class="animal-modal-research-award animal-modal-research-gate animal-modal-tooltip" data-tooltip="Establish an Observation Network and release this species"><span class="animal-modal-research-gate-heading">${modalIcon("/pz2/images/icons/icons_tierUnlock.svg", "Research Gate", "animal-modal-research-icon")}<span>Research Gate:</span></span><span class="animal-modal-research-gate-name">${modalIcon(animal.researchGate?.icon, reserveName, "animal-modal-research-icon")}<span>${escapeModalHTML(reserveName)}</span></span></span>`;
     };
     const researchLevelHTML = (number, ...awards) =>
         `<div class="animal-modal-research-level"><span class="animal-modal-research-badge">${number}</span><div class="animal-modal-research-awards">${awards.join("")}</div></div>`;
@@ -621,6 +631,7 @@ function buildAnimalModal(animal, allAnimals) {
                         ? `<div class="animal-modal-breeding-line">${simpleDetail("Reproduction Difficulty", animal.reproductionDifficulty)}</div>`
                         : ""}
                     ${litterSizeHTML ? `<div class="animal-modal-breeding-line">${litterSizeHTML}</div>` : ""}
+                    ${offspringDispersalHTML ? `<div class="animal-modal-breeding-line">${offspringDispersalHTML}</div>` : ""}
                     ${(modalHasValue(animal.preBirthMonths) || modalHasValue(animal.interbirthMonths))
                         ? `<div class="animal-modal-breeding-line">${simpleDetail("Prebirth", modalHasValue(animal.preBirthMonths) ? `${animal.preBirthMonths} months` : null)}${simpleDetail("Interbirth", modalHasValue(animal.interbirthMonths) ? `${animal.interbirthMonths} months` : null)}</div>`
                         : ""}
@@ -634,7 +645,7 @@ function buildAnimalModal(animal, allAnimals) {
                     ${animal.releasable === false || !modalList(animal.wildlifeReserves).length ? `<p class="animal-modal-empty">No Wildlife Reserves Available</p>` : ""}
                     ${modalList(animal.wildlifeReserves).length ? `<div class="animal-modal-reserve-line">${modalList(animal.wildlifeReserves).map(reserve => `<span class="animal-modal-reserve">${modalIcon(reserve.icon, reserve.name)}<strong>${escapeModalHTML(reserve.name)}</strong><small>${escapeModalHTML([reserve.continent, reserve.biome].filter(Boolean).join(", "))}</small></span>`).join("")}</div>` : ""}
                     ${modalList(animal.ecosystems).length ? `<div class="animal-modal-reserve-line">${modalList(animal.ecosystems).map(ecosystem => `<span class="animal-modal-reserve reserve-ecosystem">${modalIcon(ecosystem.icon, ecosystem.name)}<strong>${escapeModalHTML(ecosystem.name)}</strong><small>Biome: ${escapeModalHTML(ecosystem.biome || "N/A")}</small></span>`).join("")}</div>` : ""}
-                    ${modalList(animal.speciesRoles).length ? `<div class="animal-modal-wide-line"><strong>Species Roles:</strong> ${modalTextCollection(animal.speciesRoles)}</div>` : ""}
+                    ${modalList(animal.speciesRoles).length ? `<div class="animal-modal-wide-line"><strong>Species Roles:</strong><span class="animal-modal-species-role-list">${modalList(animal.speciesRoles).map((role, index, roles) => `<span class="animal-modal-species-role">${escapeModalHTML(modalValueName(role))}${index < roles.length - 1 ? "," : ""}</span>`).join(" ")}</span></div>` : ""}
                     ${modalList(animal.rolesRequired).length ? `<div class="animal-modal-wide-line"><strong>Roles Required:</strong> ${modalTextCollection(animal.rolesRequired)}</div>` : ""}
                     <span class="animal-modal-line-break"></span>
                     ${releaseGroupEntries.length ? `<div class="animal-modal-release-groups"><strong>Release Groups:</strong><div class="animal-modal-release-group-list">${releaseGroupEntries.map(releaseGroupCardHTML).join("")}</div></div>` : ""}

@@ -866,6 +866,18 @@ footer a {
     justify-content: center;
 }
 
+.animal-modal-species-role-list {
+    width: 100%;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.animal-modal-species-role {
+    display: inline-block;
+    max-width: 100%;
+    white-space: nowrap;
+}
+
 .animal-modal-disease {
     flex: 0 0 auto;
     font-weight: 500;
@@ -1132,8 +1144,11 @@ footer a {
 }
 
 .animal-modal-research-gate-name {
+    display: inline-flex;
     min-width: 0;
-    flex: 0 1 auto;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 0.35rem;
     overflow-wrap: anywhere;
 }
 
