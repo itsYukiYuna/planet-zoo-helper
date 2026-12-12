@@ -275,7 +275,7 @@ const ecosystems = {
     peatland: {
         name: "Peatland",
         biome: "Tropical",
-        icon: "/pz2/images/icons/icons_ecosystems_"
+        icon: "/pz2/images/icons/icons_ecosystems_peatland.png"
     },
     mixedLowlandForest: {
         name: "Mixed Lowland Forest",
